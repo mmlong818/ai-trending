@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026-12-05 AI 趋势日报 · AI 新项目崛起榜</title>
+<meta name="description" content="每天发现近 60 天新建、星数最高的 AI 项目">
+<link rel="alternate" type="application/rss+xml" title="AI 新项目崛起榜" href="rss.xml">
+<style>
+:root{--bg:#fbfaf7;--surface:#ffffff;--border:#e8e5de;--ink:#1b1a17;--ink-2:#5c5951;--ink-3:#8f8b80;--accent:#b8451f;--accent-soft:#faf1ee;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,"Segoe UI","Noto Sans SC",sans-serif;--green:#2d7a4f;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;}
+a{color:var(--accent);text-decoration:none;}
+a:hover{text-decoration:underline;}
+.muted{color:var(--ink-3);font-size:14px;}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px;}
+.masthead{border-bottom:3px double var(--border);padding:24px 0 16px;margin-bottom:8px;}
+.masthead-inner{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;}
+.logo{margin:0;font-family:var(--serif);font-size:26px;font-weight:normal;}
+.logo a{color:var(--ink);}
+.tagline{margin:4px 0 0;color:var(--ink-2);font-size:13px;}
+.nav{display:flex;gap:18px;font-size:14px;}
+.nav-item{color:var(--ink-2);}
+.nav-item.active{color:var(--accent);font-weight:600;}
+.foot{border-top:3px double var(--border);margin-top:48px;padding:20px 0;font-size:13px;color:var(--ink-3);text-align:center;}
+.foot a{color:var(--ink-2);}
+.pv-line{color:var(--ink-2);font-size:13px;font-variant-numeric:tabular-nums;}
+.pv-line span{color:var(--accent);font-weight:600;}
+main{padding:16px 0 32px;}
+.hero{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:28px 28px 24px;margin:8px 0 28px;}
+.hero-date{margin:0;color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums;}
+.hero-title{font-family:var(--serif);font-size:28px;font-weight:normal;margin:8px 0 6px;line-height:1.3;}
+.hero-title a{color:var(--ink);}
+.hero-sub{margin:0 0 14px;color:var(--ink-2);font-size:15px;}
+.hero-cta{display:inline-block;background:var(--accent);color:#fff;padding:8px 18px;border-radius:6px;font-size:14px;}
+.hero-cta:hover{background:#9c3a19;text-decoration:none;}
+.section-title{font-family:var(--serif);font-size:20px;font-weight:normal;border-bottom:1px solid var(--border);padding-bottom:8px;margin:32px 0 16px;}
+.section-title .count{color:var(--ink-3);font-size:14px;font-family:var(--sans);}
+.page-title{font-family:var(--serif);font-size:26px;font-weight:normal;margin:8px 0 20px;}
+.day-title{font-family:var(--serif);font-size:24px;font-weight:normal;margin:8px 0 16px;}
+.breadcrumbs{font-size:13px;color:var(--ink-3);margin:4px 0 8px;}
+.banner{background:var(--accent-soft);border:1px solid #e8c9c0;border-radius:8px;padding:12px 16px;margin:12px 0 20px;font-size:14px;}
+.feed{display:flex;flex-direction:column;gap:0;}
+.feed-card{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--border);}
+.feed-date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums;min-width:90px;padding-top:2px;}
+.feed-title{color:var(--ink);font-weight:600;}
+.feed-title:hover{color:var(--accent);}
+.feed-sub{margin:2px 0 0;color:var(--ink-3);font-size:13px;}
+.archive-link{margin:28px 0;text-align:center;}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:14px;}
+.card-changed{border-left:4px solid var(--accent);}
+.card-watched{border-left:4px solid #c9a227;}
+.card-error{border-left:4px solid #c0392b;}
+.card-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+.card-title{font-size:16px;font-weight:600;}
+.card-title a{color:var(--ink);}
+.card-title a:hover{color:var(--accent);}
+.card-title .rank{color:var(--ink-3);margin-right:6px;}
+.card-stats{display:flex;gap:14px;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.stat-delta{color:var(--green);font-weight:600;}
+.stat-stars{color:#c9a227;}
+.desc{color:var(--ink-2);margin:8px 0 0;font-size:14px;}
+.intro{margin:12px 0 8px;padding:12px 14px;background:var(--bg);border-radius:8px;font-size:14.5px;}
+.intro p{margin:0 0 8px;}
+.intro p:last-child{margin-bottom:0;}
+.intro strong{color:var(--accent);}
+.card-meta{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--ink-3);margin-top:10px;}
+.gh-link{margin-left:auto;color:var(--accent);}
+.topics{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;}
+.topic{font-size:11px;padding:2px 8px;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--ink-3);}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;background:var(--bg);border:1px solid var(--border);margin-left:6px;font-weight:normal;vertical-align:middle;}
+.badge-new{color:var(--accent);border-color:var(--accent);}
+.badge-base{color:var(--ink-3);border-color:var(--ink-3);}
+.badge-hot{color:#c0392b;border-color:#c0392b;}
+.badge-rank{color:var(--green);border-color:var(--green);}
+.badge-err{color:#c0392b;border-color:#c0392b;}
+.table-wrap{overflow-x:auto;}
+table{width:100%;border-collapse:collapse;font-size:14px;}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--border);}
+th{color:var(--ink-3);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px;}
+td.num{text-align:right;font-variant-numeric:tabular-nums;}
+.col-rank{color:var(--ink-3);width:32px;}
+td a{color:var(--accent);}
+.brief{color:var(--ink-2);font-size:13px;line-height:1.5;max-width:340px;}
+.meta-section ul{list-style:none;padding:0;font-size:14px;color:var(--ink-2);}
+.meta-section li{padding:4px 0;}
+.meta-section strong{color:var(--ink);}
+.search-box{margin:0 0 28px;}
+.search-box input{width:100%;padding:10px 14px;border:1px solid var(--border);border-radius:8px;font-size:15px;background:var(--surface);color:var(--ink);font-family:var(--sans);}
+.search-box input:focus{outline:none;border-color:var(--accent);}
+.search-results{margin-top:8px;}
+.search-hit{display:block;padding:8px 12px;border-bottom:1px solid var(--border);font-size:14px;}
+.search-hit:hover{background:var(--accent-soft);text-decoration:none;}
+.cal-month{margin-bottom:36px;}
+.cal-title{font-family:var(--serif);font-size:18px;font-weight:normal;margin:0 0 12px;}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;}
+.cal-dow{text-align:center;font-size:12px;color:var(--ink-3);padding:4px 0;font-weight:600;}
+.cal-cell{min-height:64px;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:6px;display:flex;flex-direction:column;justify-content:space-between;font-size:13px;}
+.cal-cell.empty{background:transparent;border:1px dashed var(--border);opacity:.4;}
+.cal-cell.has-report{color:var(--ink);}
+.cal-cell.has-report:hover{border-color:var(--accent);text-decoration:none;background:var(--accent-soft);}
+.cal-day{font-variant-numeric:tabular-nums;color:var(--ink-2);}
+.cal-count{font-size:11px;color:var(--accent);}
+.dual-section{display:flex;gap:28px;margin:8px 0 28px;}
+.dual-col{flex:1;min-width:0;}
+.dual-desc{color:var(--ink-3);font-size:13px;margin:0 0 12px;}
+.mini-list{display:flex;flex-direction:column;gap:0;}
+.mini-card{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;margin-bottom:6px;color:var(--ink);background:var(--surface);}
+.mini-card:hover{border-color:var(--accent);background:var(--accent-soft);text-decoration:none;}
+.mini-rank{color:var(--ink-3);font-size:15px;font-weight:600;min-width:18px;text-align:center;font-variant-numeric:tabular-nums;}
+.mini-name{flex:1;font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.mini-delta{color:var(--green);font-weight:600;font-size:14px;font-variant-numeric:tabular-nums;}
+.mini-stars{color:#c9a227;font-size:13px;font-variant-numeric:tabular-nums;}
+.mini-new{border-left:3px solid var(--accent);}
+.mini-brief{margin:-2px 0 8px 12px;color:var(--ink-3);font-size:12px;line-height:1.45;padding-left:28px;}
+@media(max-width:640px){.masthead-inner{flex-direction:column;align-items:flex-start;}.logo{font-size:22px;}.hero-title{font-size:23px;}.nav{flex-wrap:wrap;gap:14px;}.feed-date{min-width:78px;}.cal-cell{min-height:52px;font-size:11px;}td .feed-sub{display:none;}.brief{display:none;}th:nth-child(3){display:none;}.dual-section{flex-direction:column;}}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <div class="brand">
+      <h1 class="logo">🔥 <a href="index.html">AI 新项目崛起榜</a></h1>
+      <p class="tagline">每天发现近 60 天新建、星数最高的 AI 项目</p>
+    </div>
+    <nav class="nav"><a class="nav-item " href="index.html">首页</a><a class="nav-item " href="archive.html">存档</a><a class="nav-item " href="https://github.com/mmlong818/ai-trending">源码</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="breadcrumbs"><a href="index.html">首页</a> / <a href="archive.html">存档</a> / 2026-12-05</p>
+  <h2 class="day-title">2026-12-05 AI 趋势日报</h2>
+  <section><h2 class="section-title">🔥 今日涨星榜 <span class="count">GitHub Trending · 按今日新增星</span></h2>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>项目</th><th>简介</th><th>今日新增</th><th>总星数</th><th>语言</th><th>状态</th></tr></thead>
+    <tbody><tr><td class="col-rank">1</td>
+      <td><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">mattpocock/skills</a></td>
+      <td class="brief">来自 Matt Pocock(知名 TypeScript 教育者/Total TypeScript 作者)的个人 Agent 工程技能库,直接开源自他的 .agents 目录——“给真工程师的技能”。</td>
+      <td class="num">+694</td>
+      <td class="num">★ 339.7k</td>
+      <td>Shell</td><td>🆕</td></tr><tr><td class="col-rank">2</td>
+      <td><a href="https://github.com/TauricResearch/TradingAgents" target="_blank" rel="noopener">TauricResearch/TradingAgents</a></td>
+      <td class="brief">TradingAgents 是一个基于 LLM 的多 Agent 金融交易框架,用多个专业化 AI Agent 协同完成市场分析、风险评估、交易决策。</td>
+      <td class="num">+215</td>
+      <td class="num">★ 125.2k</td>
+      <td>TypeScript</td><td>🆕</td></tr><tr><td class="col-rank">3</td>
+      <td><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener">ChromeDevTools/chrome-devtools-mcp</a></td>
+      <td class="brief">Chrome DevTools 官方推出的 MCP 服务器——让编码 Agent 直接调用 Chrome DevTools 的调试能力(检查 DOM、网络、性能等)。</td>
+      <td class="num">+158</td>
+      <td class="num">★ 60.7k</td>
+      <td>TypeScript</td><td>🆕</td></tr><tr><td class="col-rank">4</td>
+      <td><a href="https://github.com/Infisical/infisical" target="_blank" rel="noopener">Infisical/infisical</a></td>
+      <td class="brief">Infisical 是开源的密钥与机密管理平台:统一管理 API Key、证书、访问权限,现在更扩展到 AI 智能体的凭据治理——让智能体安全地拿到该拿的密钥,3 万星的明星项目。</td>
+      <td class="num">+66</td>
+      <td class="num">★ 31.4k</td>
+      <td>TypeScript</td><td>🆕</td></tr><tr><td class="col-rank">5</td>
+      <td><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">BitterSecurity/Decepticon</a></td>
+      <td class="brief">Decepticon 是一个自主红队黑客智能体(Autonomous Hacking Agent for Red Team):面向授权安全测试场景,让智能体自主规划并执行攻击链路,验证目标系统的真实防御水平。</td>
+      <td class="num">+28</td>
+      <td class="num">★ 7.3k</td>
+      <td>Python</td><td>🆕</td></tr></tbody></table></div></section><section><h2 class="section-title">🆕 涨星榜新进榜详解</h2><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#1</span>
+      <a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">mattpocock/skills</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+694</span><span class="stat-stars">★ 339.7k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:来自 Matt Pocock(知名 TypeScript 教育者/Total TypeScript 作者)的个人 <strong>Agent 工程技能库</strong>,直接开源自他的 .agents 目录——“给真工程师的技能”。</p><p><strong>哪里好</strong>:以“一线工程实践”为卖点,不是玩具示例而是作者日常真实使用的 Agent 技能配置。大 V 背书+实战导向,今天 +1,894 星空降涨星榜第二。</p><p><strong>应用场景</strong>:学习资深工程师如何配置 AI Agent 技能;直接复用高质量技能模板;Agent 工作流最佳实践参考。</p></div>
+  <div class="card-meta">
+    <span>Shell</span>
+    <span>MIT</span>
+    <span>建于 2026-02-03</span>
+    <a class="gh-link" href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#2</span>
+      <a href="https://github.com/TauricResearch/TradingAgents" target="_blank" rel="noopener">TauricResearch/TradingAgents</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+215</span><span class="stat-stars">★ 125.2k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:TradingAgents 是一个<strong>基于 LLM 的多 Agent 金融交易框架</strong>,用多个专业化 AI Agent 协同完成市场分析、风险评估、交易决策。</p><p><strong>哪里好</strong>:把"多 Agent 协作"应用到金融交易——不同 Agent 扮演分析师/风控/交易员等角色,模拟真实交易团队。开源可研究,多语言文档(含中文)。今日 +177 星,是 AI+金融赛道的代表项目。</p><p><strong>应用场景</strong>:AI 辅助金融研究与策略验证;多 Agent 协作范式学习;金融工程教学与实验。<em>注:研究用途,非投资建议。</em></p></div>
+  <div class="card-meta">
+    <span>TypeScript</span>
+    <span>Apache-2.0</span>
+    <span>建于 2024-12-28</span>
+    <a class="gh-link" href="https://github.com/TauricResearch/TradingAgents" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">agent</span><span class="topic">finance</span><span class="topic">llm</span><span class="topic">multiagent</span><span class="topic">trading</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#3</span>
+      <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener">ChromeDevTools/chrome-devtools-mcp</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+158</span><span class="stat-stars">★ 60.7k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:Chrome DevTools 官方推出的 <strong>MCP 服务器</strong>——让编码 Agent 直接调用 Chrome DevTools 的调试能力(检查 DOM、网络、性能等)。</p><p><strong>哪里好</strong>:Google 官方出品,把浏览器调试“插”给 AI——Agent 不只能写代码,还能打开 DevTools 看真实运行状态、查报错、调性能。MCP 生态的标杆级官方接入。今日 +148 星。</p><p><strong>应用场景</strong>:AI 编码时自动调试前端页面;Agent 驱动的端到端问题定位;浏览器自动化的官方级工具链。</p></div>
+  <div class="card-meta">
+    <span>TypeScript</span>
+    <span>Apache-2.0</span>
+    <span>建于 2025-09-11</span>
+    <a class="gh-link" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">browser</span><span class="topic">chrome</span><span class="topic">chrome-devtools</span><span class="topic">debugging</span><span class="topic">devtools</span><span class="topic">mcp</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#4</span>
+      <a href="https://github.com/Infisical/infisical" target="_blank" rel="noopener">Infisical/infisical</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+66</span><span class="stat-stars">★ 31.4k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:Infisical 是开源的密钥与机密管理平台:统一管理 API Key、证书、访问权限,现在更扩展到 AI 智能体的凭据治理——让智能体安全地拿到该拿的密钥,3 万星的明星项目。</p><p><strong>哪里好</strong>:端到端加密的机密存储与轮换;精细的访问控制与审计;AI Agent 专属的凭据分发,智能体不再硬编码密钥;开源可自托管,也有云版本。</p><p><strong>应用场景</strong>:企业与个人统一管理散落各处的密钥;为智能体工作流安全分发凭据;替代 .env 文件和手动轮换密钥的混乱现状。</p></div>
+  <div class="card-meta">
+    <span>TypeScript</span>
+    <span>NOASSERTION</span>
+    <span>建于 2022-08-05</span>
+    <a class="gh-link" href="https://github.com/Infisical/infisical" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">acme</span><span class="topic">agents</span><span class="topic">ai-agents</span><span class="topic">certificate-management</span><span class="topic">devsecops</span><span class="topic">environment-variables</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#5</span>
+      <a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">BitterSecurity/Decepticon</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+28</span><span class="stat-stars">★ 7.3k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:Decepticon 是一个自主红队黑客智能体(Autonomous Hacking Agent for Red Team):面向授权安全测试场景,让智能体自主规划并执行攻击链路,验证目标系统的真实防御水平。</p><p><strong>哪里好</strong>:自主规划攻击路径而非单点工具;面向专业红队工作流设计;把渗透测试中最耗人力的侦察与尝试环节自动化;开源可审计。</p><p><strong>应用场景</strong>:授权渗透测试与红蓝对抗演练;安全团队验证防御体系的实际效果;漏洞赏金项目的自动化侦察。</p></div>
+  <div class="card-meta">
+    <span>Python</span>
+    <span>Apache-2.0</span>
+    <span>建于 2025-06-06</span>
+    <a class="gh-link" href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">agent</span><span class="topic">ai</span><span class="topic">ai-penetration-testing</span><span class="topic">autonomous-exploit-testing</span><span class="topic">cybersecurity</span><span class="topic">generative-ai</span></div>
+</article></section><section><h2 class="section-title">🚀 新项目崛起榜 <span class="count">近60天新建 · 按总星</span></h2>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>项目</th><th>简介</th><th>总星数</th><th>日涨星</th><th>语言</th><th>状态</th></tr></thead>
+    <tbody><tr><td class="col-rank">1</td>
+      <td><a href="https://github.com/Gathin23/cleanyourtv" target="_blank" rel="noopener">Gathin23/cleanyourtv</a></td>
+      <td class="brief">CleanYourTV 是安卓/Google TV 的&quot;去广告瘦身&quot;工具:通过 Wi-Fi 即可清除电视预装垃圾应用,把满屏广告的首页换成类 Apple TV 的干净桌面,免 Root、免数据线、不卸载任何东西、一…</td>
+      <td class="num">★ 63.1k</td>
+      <td class="num">+317</td>
+      <td>Python</td><td>🔥</td></tr><tr><td class="col-rank">2</td>
+      <td><a href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank" rel="noopener">ccch1mneyyy/dsh-Go</a></td>
+      <td class="brief">dsh-go 是 DeepSeek Harness 的 Android 客户端:把 DSH 装进口袋——手机本机直接运行智能体,也能远程遥控电脑上的 DSH,中文优先,AGPL-3.0 开源,Android 8+…</td>
+      <td class="num">★ 38.3k</td>
+      <td class="num">+603</td>
+      <td>Dart</td><td></td></tr><tr><td class="col-rank">3</td>
+      <td><a href="https://github.com/wheresryan22/anatomy" target="_blank" rel="noopener">wheresryan22/anatomy</a></td>
+      <td class="brief">Anatomy 是一个智能体技能:让 AI 用&quot;把想法造成一台真实可动的机器&quot;的方式来解释概念——生成细节丰富、可交互的等距视角插图,输出精致 SVG,还可叠加 WebGL 着色器与 3D 效果。</td>
+      <td class="num">★ 30.4k</td>
+      <td class="num">+108</td>
+      <td>JavaScript</td><td></td></tr><tr><td class="col-rank">4</td>
+      <td><a href="https://github.com/deepseek-ai/DeepInfer" target="_blank" rel="noopener">deepseek-ai/DeepInfer</a></td>
+      <td class="brief">DeepInfer 是 DeepSeek 官方开源的高性能大规模推理框架——正是支撑 DeepSeek 生产服务的同款引擎,首发支持 DeepSeek-V4.1-Flash,提供规模化服务所需的核心离线推理能力。</td>
+      <td class="num">★ 27.8k</td>
+      <td class="num">+68</td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">5</td>
+      <td><a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">heydamir/unslop</a></td>
+      <td class="brief">unslop 是一个&quot;去 AI 味&quot;的 Claude 技能(支持 Claude Code、Codex、Google Antigravity):把一眼 AI 生成的界面改造成有自己性格的设计——先找出紫渐变、发光、e…</td>
+      <td class="num">★ 26.2k</td>
+      <td class="num">+387</td>
+      <td>JavaScript</td><td></td></tr><tr><td class="col-rank">6</td>
+      <td><a href="https://github.com/deepseek-ai/dsh-superagent-prototype" target="_blank" rel="noopener">deepseek-ai/dsh-superagent-prototype</a></td>
+      <td class="brief">dsh-superagent 是 DeepSeek 团队开源的&quot;超级智能体&quot;研究原型,配套论文《Exploring Super-agent Design: Towards a More Autonomous Age…</td>
+      <td class="num">★ 25.1k</td>
+      <td class="num">+39</td>
+      <td>TypeScript</td><td></td></tr><tr><td class="col-rank">7</td>
+      <td><a href="https://github.com/JuneYaooo/rea-video" target="_blank" rel="noopener">JuneYaooo/rea-video</a></td>
+      <td class="brief">rea-video 是一个视频逆向分析技能:对任何视频逐镜头拆解——判断每个镜头是实拍、AI 生成还是代码做的,并告诉你怎么复刻;拆解结果按开放的 VIDEO.md 格式输出,中文作者出品。</td>
+      <td class="num">★ 16.3k</td>
+      <td class="num">+249</td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">8</td>
+      <td><a href="https://github.com/janestreet/agent_skills" target="_blank" rel="noopener">janestreet/agent_skills</a></td>
+      <td class="brief">agent_skills 是传奇量化巨头 Jane Street 开源的智能体技能合集:每个技能一个 SKILL.md 目录,首发 socratic-tutor——把任意 LLM 变成严格的苏格拉底式私人导师。</td>
+      <td class="num">★ 16.1k</td>
+      <td class="num">+784</td>
+      <td></td><td></td></tr><tr><td class="col-rank">9</td>
+      <td><a href="https://github.com/kingcharleslzy-ai/dsh-purge" target="_blank" rel="noopener">kingcharleslzy-ai/dsh-purge</a></td>
+      <td class="brief">dsh-purge 社区维护版是 DeepSeek Harness 的配套运维工具:提供宿主兼容、状态诊断、提示词管理、更新与本机备份回滚,基于社区开源版本持续维护。</td>
+      <td class="num">★ 15.5k</td>
+      <td class="num">+343</td>
+      <td>JavaScript</td><td></td></tr><tr><td class="col-rank">10</td>
+      <td><a href="https://github.com/amosblomqvist/learnharness" target="_blank" rel="noopener">amosblomqvist/learnharness</a></td>
+      <td class="brief">learnharness 是一个专攻&quot;学会难东西&quot;的智能体支架:把学习任务交给智能体长期经营,由它负责规划学习路径、组织练习与检验掌握度,直到你真正学会为止。</td>
+      <td class="num">★ 15.4k</td>
+      <td class="num">+259</td>
+      <td>TypeScript</td><td></td></tr></tbody></table></div></section><section><h2 class="section-title">🆕 崛起榜新进榜 / 重大变化</h2><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#1</span>
+      <a href="https://github.com/Gathin23/cleanyourtv" target="_blank" rel="noopener">Gathin23/cleanyourtv</a>
+      <span class="badge badge-hot">🔥 涨星加速 142→317</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+317</span><span class="stat-stars">★ 63.1k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:CleanYourTV 是安卓/Google TV 的"去广告瘦身"工具:通过 Wi-Fi 即可清除电视预装垃圾应用,把满屏广告的首页换成类 Apple TV 的干净桌面,免 Root、免数据线、不卸载任何东西、一行命令可还原。</p><p><strong>哪里好</strong>:不破解不刷机,风险极低;所有系统应用只是停用而非删除,一条命令整体还原;全程 Wi-Fi 操作,小白可用;直接解决智能电视广告满天飞、桌面臃肿的普遍痛点,因此发布即爆火。</p><p><strong>应用场景</strong>:家里 Android/Google TV 广告烦人想换干净桌面;给长辈的电视做极简化设置;批量整理酒店、展厅等场景的电视设备。</p></div>
+  <div class="card-meta">
+    <span>Python</span>
+    <span>NOASSERTION</span>
+    <span>建于 2026-10-17</span>
+    <a class="gh-link" href="https://github.com/Gathin23/cleanyourtv" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">adb</span><span class="topic">adblock</span><span class="topic">android-tv</span><span class="topic">android-tv-launcher</span><span class="topic">apple-tv</span><span class="topic">bloatware-removal</span></div>
+</article></section><section class="meta-section"><h2 class="section-title">📈 追踪元数据</h2><ul>
+    <li>涨星榜:<strong>5</strong> 个 AI 项目(来自 GitHub Trending 今日榜)</li>
+    <li>崛起榜候选池:<strong>1726</strong> 个近60天新建 AI 项目(原始 3097)</li>
+    <li>关键词:<strong>62</strong> 组 · 失败 0 组</li>
+    <li>数据源:github-api(anonymous) · 生成于 2026-12-05 04:11</li>
+  </ul></section>
+  <p class="archive-link"><a href="archive.html">← 返回存档</a></p>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>每天 12:00 自动更新 · 数据源 GitHub Search API · <a href="https://github.com/mmlong818/ai-trending">源代码</a></p>
+    <p class="pv-line">📖 全站累计阅读 <span id="site-pv-display">12,000</span> 次</p>
+    <p class="muted">候选池:近 60 天新建的 AI 项目 · 按总星排序 = 崛起热度</p>
+  </div>
+  <span id="busuanzi_value_site_pv" style="display:none"></span>
+  <script>
+  (function(){
+    var BASE = 12000; // 阅读量基数:显示值 = 基数 + 真实计数
+    function fmt(n){ return Number(n).toLocaleString('zh-CN'); }
+    function upd(){
+      var pv = document.getElementById('busuanzi_value_site_pv');
+      var d1 = document.getElementById('site-pv-display');
+      var pvNum = parseInt(pv && pv.textContent, 10);
+      if (d1 && !isNaN(pvNum)) d1.textContent = fmt(BASE + pvNum);
+    }
+    var el = document.getElementById('busuanzi_value_site_pv');
+    if (el) new MutationObserver(upd).observe(el, {childList:true, characterData:true, subtree:true});
+    upd();
+  })();
+  </script>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>
