@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026-12-10 AI 趋势日报 · AI 新项目崛起榜</title>
+<meta name="description" content="每天发现近 60 天新建、星数最高的 AI 项目">
+<link rel="alternate" type="application/rss+xml" title="AI 新项目崛起榜" href="rss.xml">
+<style>
+:root{--bg:#fbfaf7;--surface:#ffffff;--border:#e8e5de;--ink:#1b1a17;--ink-2:#5c5951;--ink-3:#8f8b80;--accent:#b8451f;--accent-soft:#faf1ee;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,"Segoe UI","Noto Sans SC",sans-serif;--green:#2d7a4f;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;}
+a{color:var(--accent);text-decoration:none;}
+a:hover{text-decoration:underline;}
+.muted{color:var(--ink-3);font-size:14px;}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px;}
+.masthead{border-bottom:3px double var(--border);padding:24px 0 16px;margin-bottom:8px;}
+.masthead-inner{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;}
+.logo{margin:0;font-family:var(--serif);font-size:26px;font-weight:normal;}
+.logo a{color:var(--ink);}
+.tagline{margin:4px 0 0;color:var(--ink-2);font-size:13px;}
+.nav{display:flex;gap:18px;font-size:14px;}
+.nav-item{color:var(--ink-2);}
+.nav-item.active{color:var(--accent);font-weight:600;}
+.foot{border-top:3px double var(--border);margin-top:48px;padding:20px 0;font-size:13px;color:var(--ink-3);text-align:center;}
+.foot a{color:var(--ink-2);}
+.pv-line{color:var(--ink-2);font-size:13px;font-variant-numeric:tabular-nums;}
+.pv-line span{color:var(--accent);font-weight:600;}
+main{padding:16px 0 32px;}
+.hero{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:28px 28px 24px;margin:8px 0 28px;}
+.hero-date{margin:0;color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums;}
+.hero-title{font-family:var(--serif);font-size:28px;font-weight:normal;margin:8px 0 6px;line-height:1.3;}
+.hero-title a{color:var(--ink);}
+.hero-sub{margin:0 0 14px;color:var(--ink-2);font-size:15px;}
+.hero-cta{display:inline-block;background:var(--accent);color:#fff;padding:8px 18px;border-radius:6px;font-size:14px;}
+.hero-cta:hover{background:#9c3a19;text-decoration:none;}
+.section-title{font-family:var(--serif);font-size:20px;font-weight:normal;border-bottom:1px solid var(--border);padding-bottom:8px;margin:32px 0 16px;}
+.section-title .count{color:var(--ink-3);font-size:14px;font-family:var(--sans);}
+.page-title{font-family:var(--serif);font-size:26px;font-weight:normal;margin:8px 0 20px;}
+.day-title{font-family:var(--serif);font-size:24px;font-weight:normal;margin:8px 0 16px;}
+.breadcrumbs{font-size:13px;color:var(--ink-3);margin:4px 0 8px;}
+.banner{background:var(--accent-soft);border:1px solid #e8c9c0;border-radius:8px;padding:12px 16px;margin:12px 0 20px;font-size:14px;}
+.feed{display:flex;flex-direction:column;gap:0;}
+.feed-card{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--border);}
+.feed-date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums;min-width:90px;padding-top:2px;}
+.feed-title{color:var(--ink);font-weight:600;}
+.feed-title:hover{color:var(--accent);}
+.feed-sub{margin:2px 0 0;color:var(--ink-3);font-size:13px;}
+.archive-link{margin:28px 0;text-align:center;}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:14px;}
+.card-changed{border-left:4px solid var(--accent);}
+.card-watched{border-left:4px solid #c9a227;}
+.card-error{border-left:4px solid #c0392b;}
+.card-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+.card-title{font-size:16px;font-weight:600;}
+.card-title a{color:var(--ink);}
+.card-title a:hover{color:var(--accent);}
+.card-title .rank{color:var(--ink-3);margin-right:6px;}
+.card-stats{display:flex;gap:14px;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.stat-delta{color:var(--green);font-weight:600;}
+.stat-stars{color:#c9a227;}
+.desc{color:var(--ink-2);margin:8px 0 0;font-size:14px;}
+.intro{margin:12px 0 8px;padding:12px 14px;background:var(--bg);border-radius:8px;font-size:14.5px;}
+.intro p{margin:0 0 8px;}
+.intro p:last-child{margin-bottom:0;}
+.intro strong{color:var(--accent);}
+.card-meta{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--ink-3);margin-top:10px;}
+.gh-link{margin-left:auto;color:var(--accent);}
+.topics{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;}
+.topic{font-size:11px;padding:2px 8px;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--ink-3);}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;background:var(--bg);border:1px solid var(--border);margin-left:6px;font-weight:normal;vertical-align:middle;}
+.badge-new{color:var(--accent);border-color:var(--accent);}
+.badge-base{color:var(--ink-3);border-color:var(--ink-3);}
+.badge-hot{color:#c0392b;border-color:#c0392b;}
+.badge-rank{color:var(--green);border-color:var(--green);}
+.badge-err{color:#c0392b;border-color:#c0392b;}
+.table-wrap{overflow-x:auto;}
+table{width:100%;border-collapse:collapse;font-size:14px;}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--border);}
+th{color:var(--ink-3);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px;}
+td.num{text-align:right;font-variant-numeric:tabular-nums;}
+.col-rank{color:var(--ink-3);width:32px;}
+td a{color:var(--accent);}
+.brief{color:var(--ink-2);font-size:13px;line-height:1.5;max-width:340px;}
+.meta-section ul{list-style:none;padding:0;font-size:14px;color:var(--ink-2);}
+.meta-section li{padding:4px 0;}
+.meta-section strong{color:var(--ink);}
+.search-box{margin:0 0 28px;}
+.search-box input{width:100%;padding:10px 14px;border:1px solid var(--border);border-radius:8px;font-size:15px;background:var(--surface);color:var(--ink);font-family:var(--sans);}
+.search-box input:focus{outline:none;border-color:var(--accent);}
+.search-results{margin-top:8px;}
+.search-hit{display:block;padding:8px 12px;border-bottom:1px solid var(--border);font-size:14px;}
+.search-hit:hover{background:var(--accent-soft);text-decoration:none;}
+.cal-month{margin-bottom:36px;}
+.cal-title{font-family:var(--serif);font-size:18px;font-weight:normal;margin:0 0 12px;}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;}
+.cal-dow{text-align:center;font-size:12px;color:var(--ink-3);padding:4px 0;font-weight:600;}
+.cal-cell{min-height:64px;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:6px;display:flex;flex-direction:column;justify-content:space-between;font-size:13px;}
+.cal-cell.empty{background:transparent;border:1px dashed var(--border);opacity:.4;}
+.cal-cell.has-report{color:var(--ink);}
+.cal-cell.has-report:hover{border-color:var(--accent);text-decoration:none;background:var(--accent-soft);}
+.cal-day{font-variant-numeric:tabular-nums;color:var(--ink-2);}
+.cal-count{font-size:11px;color:var(--accent);}
+.dual-section{display:flex;gap:28px;margin:8px 0 28px;}
+.dual-col{flex:1;min-width:0;}
+.dual-desc{color:var(--ink-3);font-size:13px;margin:0 0 12px;}
+.mini-list{display:flex;flex-direction:column;gap:0;}
+.mini-card{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;margin-bottom:6px;color:var(--ink);background:var(--surface);}
+.mini-card:hover{border-color:var(--accent);background:var(--accent-soft);text-decoration:none;}
+.mini-rank{color:var(--ink-3);font-size:15px;font-weight:600;min-width:18px;text-align:center;font-variant-numeric:tabular-nums;}
+.mini-name{flex:1;font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.mini-delta{color:var(--green);font-weight:600;font-size:14px;font-variant-numeric:tabular-nums;}
+.mini-stars{color:#c9a227;font-size:13px;font-variant-numeric:tabular-nums;}
+.mini-new{border-left:3px solid var(--accent);}
+.mini-brief{margin:-2px 0 8px 12px;color:var(--ink-3);font-size:12px;line-height:1.45;padding-left:28px;}
+@media(max-width:640px){.masthead-inner{flex-direction:column;align-items:flex-start;}.logo{font-size:22px;}.hero-title{font-size:23px;}.nav{flex-wrap:wrap;gap:14px;}.feed-date{min-width:78px;}.cal-cell{min-height:52px;font-size:11px;}td .feed-sub{display:none;}.brief{display:none;}th:nth-child(3){display:none;}.dual-section{flex-direction:column;}}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <div class="brand">
+      <h1 class="logo">🔥 <a href="index.html">AI 新项目崛起榜</a></h1>
+      <p class="tagline">每天发现近 60 天新建、星数最高的 AI 项目</p>
+    </div>
+    <nav class="nav"><a class="nav-item " href="index.html">首页</a><a class="nav-item " href="archive.html">存档</a><a class="nav-item " href="https://github.com/mmlong818/ai-trending">源码</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="breadcrumbs"><a href="index.html">首页</a> / <a href="archive.html">存档</a> / 2026-12-10</p>
+  <h2 class="day-title">2026-12-10 AI 趋势日报</h2>
+  <section><h2 class="section-title">🔥 今日涨星榜 <span class="count">GitHub Trending · 按今日新增星</span></h2>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>项目</th><th>简介</th><th>今日新增</th><th>总星数</th><th>语言</th><th>状态</th></tr></thead>
+    <tbody><tr><td class="col-rank">1</td>
+      <td><a href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener">magnitudedev/magnitude</a></td>
+      <td class="brief">magnitude 是开源推理服务器:根据你的硬件自动匹配最优本地模型,并即插即用接入你已有的编码 Agent。</td>
+      <td class="num">+1598</td>
+      <td class="num">★ 15.1k</td>
+      <td>Rust</td><td></td></tr><tr><td class="col-rank">2</td>
+      <td><a href="https://github.com/hindsightai/hindsight" target="_blank" rel="noopener">hindsightai/hindsight</a></td>
+      <td class="brief">Hindsight 是一个&quot;会学习&quot;的智能体记忆系统:让 AI 智能体记住历史交互并从中提炼经验,越用越懂你的项目与偏好,6.8 万星的热门项目。</td>
+      <td class="num">+1573</td>
+      <td class="num">★ 68.6k</td>
+      <td>Python</td><td>🆕</td></tr><tr><td class="col-rank">3</td>
+      <td><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">BitterSecurity/Decepticon</a></td>
+      <td class="brief">Decepticon 是一个自主红队黑客智能体(Autonomous Hacking Agent for Red Team):面向授权安全测试场景,让智能体自主规划并执行攻击链路,验证目标系统的真实防御水平。</td>
+      <td class="num">+601</td>
+      <td class="num">★ 10.1k</td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">4</td>
+      <td><a href="https://github.com/PurpleDoubleD/locally-uncensored" target="_blank" rel="noopener">PurpleDoubleD/locally-uncensored</a></td>
+      <td class="brief">locally-uncensored 是一个桌面端一体化本地 AI 工作室:聊天、图像与视频生成、编程智能体全都在一个免费开源应用里,支持 Windows 与 Linux,无需 Docker、无需终端、无需云端。</td>
+      <td class="num">+504</td>
+      <td class="num">★ 6.5k</td>
+      <td>TypeScript</td><td>🆕</td></tr><tr><td class="col-rank">5</td>
+      <td><a href="https://github.com/ruvnet/ruflo" target="_blank" rel="noopener">ruvnet/ruflo</a></td>
+      <td class="brief">ruflo 自称“原初 Agent 元框架(meta-harness)”,用于部署智能多玩家集群(swarms)、协调自主工作流。</td>
+      <td class="num">+465</td>
+      <td class="num">★ 83.9k</td>
+      <td>TypeScript</td><td></td></tr><tr><td class="col-rank">6</td>
+      <td><a href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener">unslothai/unsloth</a></td>
+      <td class="brief">unsloth 是知名的LLM/扩散模型本地训练与运行框架,新版提供本地 UI,支持 Qwen3.8、Kimi K3、MiniMax-H3、Gemma 等最新模型的微调与训练。</td>
+      <td class="num">+344</td>
+      <td class="num">★ 82.9k</td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">7</td>
+      <td><a href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener">langbot-app/LangBot</a></td>
+      <td class="brief">LangBot 是生产级多平台智能 IM 机器人开发平台:工作流、Agent、知识库编排加插件系统,支持 Discord/Slack/Telegram/微信(含企微智能机器人)/飞书/钉钉/QQ 等主流平台,2 万星。</td>
+      <td class="num">+265</td>
+      <td class="num">★ 20.8k</td>
+      <td>Python</td><td>🆕</td></tr><tr><td class="col-rank">8</td>
+      <td><a href="https://github.com/ethanplusai/sellbird" target="_blank" rel="noopener">ethanplusai/sellbird</a></td>
+      <td class="brief">Sellbird(前身为 Harvey)是开源的外联(Outreach)平台:直接跑在你已有的 Claude 或 ChatGPT 订阅上——自动找目标公司与决策人、验证邮箱、撰写个性化冷邮件、发送并处理回复。</td>
+      <td class="num">+264</td>
+      <td class="num">★ 9.9k</td>
+      <td>Python</td><td>🆕</td></tr><tr><td class="col-rank">9</td>
+      <td><a href="https://github.com/XiaomingX/ai-money-maker-handbook" target="_blank" rel="noopener">XiaomingX/ai-money-maker-handbook</a></td>
+      <td class="brief">ai-money-maker-handbook 是一份 AI 副业赚钱开源手册:系统整理利用 AI 做副业项目的思路、工具与实操路径,近万星的人气指南(中英双语)。</td>
+      <td class="num">+232</td>
+      <td class="num">★ 10k</td>
+      <td>CSS</td><td>🆕</td></tr><tr><td class="col-rank">10</td>
+      <td><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener">mksglu/context-mode</a></td>
+      <td class="brief">context-mode 是 AI 编码 Agent 的上下文窗口优化工具:把工具输出放进沙箱(减少 98% token)、持久化会话记忆,让 Agent 跑得更久更省。</td>
+      <td class="num">+114</td>
+      <td class="num">★ 35.5k</td>
+      <td>JavaScript</td><td>🆕</td></tr></tbody></table></div></section><section><h2 class="section-title">🆕 涨星榜新进榜详解</h2><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#2</span>
+      <a href="https://github.com/hindsightai/hindsight" target="_blank" rel="noopener">hindsightai/hindsight</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+1573</span><span class="stat-stars">★ 68.6k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:Hindsight 是一个"会学习"的智能体记忆系统:让 AI 智能体记住历史交互并从中提炼经验,越用越懂你的项目与偏好,6.8 万星的热门项目。</p><p><strong>哪里好</strong>:不止存储而是"学习"——从过往会话中提炼可复用经验;解决智能体长期运行的记忆断层;面向智能体场景设计,接入简单。</p><p><strong>应用场景</strong>:给 Claude Code 等智能体加装长期记忆;个人助手越用越顺手;多会话项目知识的持续沉淀。</p></div>
+  <div class="card-meta">
+    <span>Python</span>
+    <span>MIT</span>
+    <span>建于 2025-10-30</span>
+    <a class="gh-link" href="https://github.com/hindsightai/hindsight" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">agentic-ai</span><span class="topic">agents</span><span class="topic">ai-memory</span><span class="topic">memory</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#4</span>
+      <a href="https://github.com/PurpleDoubleD/locally-uncensored" target="_blank" rel="noopener">PurpleDoubleD/locally-uncensored</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+504</span><span class="stat-stars">★ 6.5k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:locally-uncensored 是一个桌面端一体化本地 AI 工作室:聊天、图像与视频生成、编程智能体全都在一个免费开源应用里,支持 Windows 与 Linux,无需 Docker、无需终端、无需云端。</p><p><strong>哪里好</strong>:零门槛——装完就用,不折腾环境;全本地运行,数据与生成内容不出本机;一个应用集齐四种 AI 能力,替代多个分散工具。</p><p><strong>应用场景</strong>:想在本地无限制使用 AI 的个人用户;离线环境的 AI 工作站;不想装 Docker/配终端的小白用户。</p></div>
+  <div class="card-meta">
+    <span>TypeScript</span>
+    <span>AGPL-3.0</span>
+    <span>建于 2026-03-24</span>
+    <a class="gh-link" href="https://github.com/PurpleDoubleD/locally-uncensored" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">agent</span><span class="topic">ai-chat</span><span class="topic">ai-studio</span><span class="topic">all-in-one</span><span class="topic">coding-agent</span><span class="topic">desktop-app</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#7</span>
+      <a href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener">langbot-app/LangBot</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+265</span><span class="stat-stars">★ 20.8k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:LangBot 是生产级多平台智能 IM 机器人开发平台:工作流、Agent、知识库编排加插件系统,支持 Discord/Slack/Telegram/微信(含企微智能机器人)/飞书/钉钉/QQ 等主流平台,2 万星。</p><p><strong>哪里好</strong>:一套代码接入几乎所有 IM 平台;可视化工作流 + Agent + 知识库三件套编排;模型接入广泛(ChatGPT、DeepSeek、Claude、Gemini、Ollama 等);生产级稳定性与插件生态。</p><p><strong>应用场景</strong>:企业微信群/钉钉/飞书部署 AI 助手机器人;社群自动化运营与客服;个人搭建多平台 AI 机器人。</p></div>
+  <div class="card-meta">
+    <span>Python</span>
+    <span>Apache-2.0</span>
+    <span>建于 2022-12-07</span>
+    <a class="gh-link" href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">agent</span><span class="topic">coze</span><span class="topic">deepseek</span><span class="topic">dify</span><span class="topic">dingtalk</span><span class="topic">discord</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#8</span>
+      <a href="https://github.com/ethanplusai/sellbird" target="_blank" rel="noopener">ethanplusai/sellbird</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+264</span><span class="stat-stars">★ 9.9k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:Sellbird(前身为 Harvey)是开源的外联(Outreach)平台:直接跑在你已有的 Claude 或 ChatGPT 订阅上——自动找目标公司与决策人、验证邮箱、撰写个性化冷邮件、发送并处理回复。</p><p><strong>哪里好</strong>:复用现有大模型订阅,不额外付 API 费;外联全流程自动化,从找客到回信一条龙;开源可自托管,冷邮件营销的平价方案。</p><p><strong>应用场景</strong>:独立开发者与小型 B2B 团队的客户开发;自动化冷邮件外联与跟进;销售线索挖掘与验证。</p></div>
+  <div class="card-meta">
+    <span>Python</span>
+    <span>AGPL-3.0</span>
+    <span>建于 2026-03-12</span>
+    <a class="gh-link" href="https://github.com/ethanplusai/sellbird" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">ai-agent</span><span class="topic">autonomous-agent</span><span class="topic">claude</span><span class="topic">claude-code</span><span class="topic">codex</span><span class="topic">cold-email</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#9</span>
+      <a href="https://github.com/XiaomingX/ai-money-maker-handbook" target="_blank" rel="noopener">XiaomingX/ai-money-maker-handbook</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+232</span><span class="stat-stars">★ 10k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:ai-money-maker-handbook 是一份 AI 副业赚钱开源手册:系统整理利用 AI 做副业项目的思路、工具与实操路径,近万星的人气指南(中英双语)。</p><p><strong>哪里好</strong>:副业项目按门类成体系整理,可按自身技能对号入座;强调用现成 AI 工具降低启动门槛;中英双语,覆盖国内外变现渠道。</p><p><strong>应用场景</strong>:想用 AI 做副业的上班族与学生;寻找 AI 变现方向的灵感手册;自媒体与知识付费的内容选题库。</p></div>
+  <div class="card-meta">
+    <span>CSS</span>
+    <span>Apache-2.0</span>
+    <span>建于 2024-11-12</span>
+    <a class="gh-link" href="https://github.com/XiaomingX/ai-money-maker-handbook" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">awesome</span><span class="topic">jobleap</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#10</span>
+      <a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener">mksglu/context-mode</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+114</span><span class="stat-stars">★ 35.5k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:context-mode 是 AI 编码 Agent 的<strong>上下文窗口优化工具</strong>:把工具输出放进沙箱(减少 98% token)、持久化会话记忆,让 Agent 跑得更久更省。</p><p><strong>哪里好</strong>:直击编码 Agent 的成本痛点——工具返回内容动辄吃掉海量上下文,沙箱化后省 98%,还支持跨会话记忆。今日 +96 星。</p><p><strong>应用场景</strong>:Claude Code/Codex 长会话的成本压缩;大型代码库下 Agent 上下文管理;多会话工作记忆延续。</p></div>
+  <div class="card-meta">
+    <span>JavaScript</span>
+    <span>NOASSERTION</span>
+    <span>建于 2026-02-23</span>
+    <a class="gh-link" href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">antigravity</span><span class="topic">claude</span><span class="topic">claude-code</span><span class="topic">claude-code-hooks</span><span class="topic">claude-code-plugins</span><span class="topic">claude-code-skill</span></div>
+</article></section><section><h2 class="section-title">🚀 新项目崛起榜 <span class="count">近60天新建 · 按总星</span></h2>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>项目</th><th>简介</th><th>总星数</th><th>日涨星</th><th>语言</th><th>状态</th></tr></thead>
+    <tbody><tr><td class="col-rank">1</td>
+      <td><a href="https://github.com/Gathin23/cleanyourtv" target="_blank" rel="noopener">Gathin23/cleanyourtv</a></td>
+      <td class="brief">CleanYourTV 是安卓/Google TV 的&quot;去广告瘦身&quot;工具:通过 Wi-Fi 即可清除电视预装垃圾应用,把满屏广告的首页换成类 Apple TV 的干净桌面,免 Root、免数据线、不卸载任何东西、一…</td>
+      <td class="num">★ 64.1k</td>
+      <td class="num">+159</td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">2</td>
+      <td><a href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank" rel="noopener">ccch1mneyyy/dsh-Go</a></td>
+      <td class="brief">dsh-go 是 DeepSeek Harness 的 Android 客户端:把 DSH 装进口袋——手机本机直接运行智能体,也能远程遥控电脑上的 DSH,中文优先,AGPL-3.0 开源,Android 8+…</td>
+      <td class="num">★ 42.2k</td>
+      <td class="num">+1164</td>
+      <td>Dart</td><td></td></tr><tr><td class="col-rank">3</td>
+      <td><a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">heydamir/unslop</a></td>
+      <td class="brief">unslop 是一个&quot;去 AI 味&quot;的 Claude 技能(支持 Claude Code、Codex、Google Antigravity):把一眼 AI 生成的界面改造成有自己性格的设计——先找出紫渐变、发光、e…</td>
+      <td class="num">★ 28.4k</td>
+      <td class="num">+502</td>
+      <td>JavaScript</td><td></td></tr><tr><td class="col-rank">4</td>
+      <td><a href="https://github.com/deepseek-ai/DeepInfer" target="_blank" rel="noopener">deepseek-ai/DeepInfer</a></td>
+      <td class="brief">DeepInfer 是 DeepSeek 官方开源的高性能大规模推理框架——正是支撑 DeepSeek 生产服务的同款引擎,首发支持 DeepSeek-V4.1-Flash,提供规模化服务所需的核心离线推理能力。</td>
+      <td class="num">★ 28k</td>
+      <td class="num">+34</td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">5</td>
+      <td><a href="https://github.com/deepseek-ai/dsh-superagent-prototype" target="_blank" rel="noopener">deepseek-ai/dsh-superagent-prototype</a></td>
+      <td class="brief">dsh-superagent 是 DeepSeek 团队开源的&quot;超级智能体&quot;研究原型,配套论文《Exploring Super-agent Design: Towards a More Autonomous Age…</td>
+      <td class="num">★ 25.4k</td>
+      <td class="num">+37</td>
+      <td>TypeScript</td><td></td></tr><tr><td class="col-rank">6</td>
+      <td><a href="https://github.com/janestreet/agent_skills" target="_blank" rel="noopener">janestreet/agent_skills</a></td>
+      <td class="brief">agent_skills 是传奇量化巨头 Jane Street 开源的智能体技能合集:每个技能一个 SKILL.md 目录,首发 socratic-tutor——把任意 LLM 变成严格的苏格拉底式私人导师。</td>
+      <td class="num">★ 18.1k</td>
+      <td class="num">+276</td>
+      <td></td><td></td></tr><tr><td class="col-rank">7</td>
+      <td><a href="https://github.com/JuneYaooo/rea-video" target="_blank" rel="noopener">JuneYaooo/rea-video</a></td>
+      <td class="brief">rea-video 是一个视频逆向分析技能:对任何视频逐镜头拆解——判断每个镜头是实拍、AI 生成还是代码做的,并告诉你怎么复刻;拆解结果按开放的 VIDEO.md 格式输出,中文作者出品。</td>
+      <td class="num">★ 17.5k</td>
+      <td class="num">+235</td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">8</td>
+      <td><a href="https://github.com/amosblomqvist/learnharness" target="_blank" rel="noopener">amosblomqvist/learnharness</a></td>
+      <td class="brief">learnharness 是一个专攻&quot;学会难东西&quot;的智能体支架:把学习任务交给智能体长期经营,由它负责规划学习路径、组织练习与检验掌握度,直到你真正学会为止。</td>
+      <td class="num">★ 17.2k</td>
+      <td class="num">+307</td>
+      <td>TypeScript</td><td></td></tr><tr><td class="col-rank">9</td>
+      <td><a href="https://github.com/kingcharleslzy-ai/dsh-purge" target="_blank" rel="noopener">kingcharleslzy-ai/dsh-purge</a></td>
+      <td class="brief">dsh-purge 社区维护版是 DeepSeek Harness 的配套运维工具:提供宿主兼容、状态诊断、提示词管理、更新与本机备份回滚,基于社区开源版本持续维护。</td>
+      <td class="num">★ 16.8k</td>
+      <td class="num">+244</td>
+      <td>JavaScript</td><td></td></tr><tr><td class="col-rank">10</td>
+      <td><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a></td>
+      <td class="brief">Sculta 是一个约 1.7MB 的纯 Rust 无头 3D 多面体建模引擎,专为 AI 智能体打造,定位是&quot;无头 Blender 的独立替代品&quot;:提供 B-rep 建模、CLI、WASM 与 MCP 服务器。</td>
+      <td class="num">★ 16.1k</td>
+      <td class="num">+1950</td>
+      <td>Rust</td><td>🆕</td></tr></tbody></table></div></section><section><h2 class="section-title">🆕 崛起榜新进榜 / 重大变化</h2><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#10</span>
+      <a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+1950</span><span class="stat-stars">★ 16.1k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:Sculta 是一个约 1.7MB 的纯 Rust 无头 3D 多面体建模引擎,专为 AI 智能体打造,定位是"无头 Blender 的独立替代品":提供 B-rep 建模、CLI、WASM 与 MCP 服务器。</p><p><strong>哪里好</strong>:用 1.7MB 的单一二进制替代 953MB 的 Blender 桌面套件和脆弱的 bpy 脚本;声明式管道语言(Sculta-Pipe)加语义化边/面选择器;默认严格的流形 CSG 布尔运算、事务性快照、内置零 GPU 渲染器——为智能体自动化建模而生。</p><p><strong>应用场景</strong>:让 AI 智能体直接进行 3D 建模与布尔运算;CI 中无 GPU 环境批量出渲染图;替代重量级 DCC 工具的轻量建模管线。</p></div>
+  <div class="card-meta">
+    <span>Rust</span>
+    <span>GPL-3.0</span>
+    <span>建于 2026-12-02</span>
+    <a class="gh-link" href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">3d</span><span class="topic">3mf</span><span class="topic">ai-agents</span><span class="topic">cad</span><span class="topic">gltf</span><span class="topic">mcp</span></div>
+</article></section><section class="meta-section"><h2 class="section-title">📈 追踪元数据</h2><ul>
+    <li>涨星榜:<strong>10</strong> 个 AI 项目(来自 GitHub Trending 今日榜)</li>
+    <li>崛起榜候选池:<strong>1706</strong> 个近60天新建 AI 项目(原始 3067)</li>
+    <li>关键词:<strong>62</strong> 组 · 失败 0 组</li>
+    <li>数据源:github-api(anonymous) · 生成于 2026-12-10 04:18</li>
+  </ul></section>
+  <p class="archive-link"><a href="archive.html">← 返回存档</a></p>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>每天 12:00 自动更新 · 数据源 GitHub Search API · <a href="https://github.com/mmlong818/ai-trending">源代码</a></p>
+    <p class="pv-line">📖 全站累计阅读 <span id="site-pv-display">12,000</span> 次</p>
+    <p class="muted">候选池:近 60 天新建的 AI 项目 · 按总星排序 = 崛起热度</p>
+  </div>
+  <span id="busuanzi_value_site_pv" style="display:none"></span>
+  <script>
+  (function(){
+    var BASE = 12000; // 阅读量基数:显示值 = 基数 + 真实计数
+    function fmt(n){ return Number(n).toLocaleString('zh-CN'); }
+    function upd(){
+      var pv = document.getElementById('busuanzi_value_site_pv');
+      var d1 = document.getElementById('site-pv-display');
+      var pvNum = parseInt(pv && pv.textContent, 10);
+      if (d1 && !isNaN(pvNum)) d1.textContent = fmt(BASE + pvNum);
+    }
+    var el = document.getElementById('busuanzi_value_site_pv');
+    if (el) new MutationObserver(upd).observe(el, {childList:true, characterData:true, subtree:true});
+    upd();
+  })();
+  </script>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>
