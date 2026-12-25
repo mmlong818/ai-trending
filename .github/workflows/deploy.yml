@@ -19,7 +19,8 @@ jobs:
       - uses: actions/configure-pages@v5
       - run: |
           mkdir -p ./_site
-          cp -r reports/*.html ./_site/ 2>/dev/null || true
+          # 整目录复制:除 *.html 外还有 rss.xml / sitemap.xml / robots.txt / llms.txt / .nojekyll
+          cp -r reports/. ./_site/ 2>/dev/null || true
           if [ ! -f ./_site/index.html ]; then echo '<!DOCTYPE html><html><head><meta charset="utf-8"><title>AI Trending</title></head><body><h1>暂无报告</h1></body></html>' > ./_site/index.html; fi
       - uses: actions/upload-pages-artifact@v3
         with:
