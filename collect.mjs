@@ -7,14 +7,16 @@
 //   4. 算 top10 日涨星 diff(崛起榜)
 //   5. 对"需详述"项目抓 README
 //   6. 变化检测
-//   7. 抓取 GitHub Trending → 过滤 AI → 涨星榜
-//   8. 产出 ranking-YYYY-MM-DD.json
+//   7. 抓取 GitHub Trending → 过滤 AI → 涨星榜(补总星)
+//   8. HN 热度信号(第二信号源:社区讨论注意力,须有链接佐证)
+//   9. 产出 ranking-YYYY-MM-DD.json
 
 import { writeFileSync, readFileSync, mkdirSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { searchRepos, getReadmeExcerpt, getRepo, HAS_TOKEN, rateLimitStatus } from "./lib/github.mjs";
+import { hnLookup } from "./lib/hn.mjs";
 import { KEYWORD_GROUPS, buildQuery } from "./lib/keywords.mjs";
 import { filterAndDedup, slimRepo, isAITool } from "./lib/filter.mjs";
 import {
@@ -50,10 +52,11 @@ async function main() {
   ensureDirs();
   if (!existsSync(RANKING_DIR)) mkdirSync(RANKING_DIR, { recursive: true });
 
-  // 1. 搜索候选池
+  // 1. 搜索候选池(同时统计每个仓库被多少组关键词命中 = 多来源佐证信号)
   log(`▶ 开始搜索,共 ${KEYWORD_GROUPS.length} 组关键词...`);
   const rawItems = [];
   const failedKeywords = [];
+  const hitCounter = new Map(); // full_name -> Set(命中组索引)
   for (let i = 0; i < KEYWORD_GROUPS.length; i++) {
     const kws = KEYWORD_GROUPS[i];
     const query = buildQuery(kws);
@@ -61,6 +64,11 @@ async function main() {
       const items = await searchRepos(query, { perPage: 100 });
       log(`  [${i + 1}/${KEYWORD_GROUPS.length}] "${kws.join("/")}" → ${items.length} 条`);
       rawItems.push(...items);
+      for (const it of items) {
+        if (!it?.full_name) continue;
+        if (!hitCounter.has(it.full_name)) hitCounter.set(it.full_name, new Set());
+        hitCounter.get(it.full_name).add(i);
+      }
     } catch (e) {
       log(`  [${i + 1}/${KEYWORD_GROUPS.length}] "${kws.join("/")}" ✗ ${e?.message || e}`);
       failedKeywords.push(kws.join("/"));
@@ -72,7 +80,10 @@ async function main() {
   const deduped = filterAndDedup(rawItems);
   log(`✓ 过滤去重后 ${deduped.length} 条 AI 相关仓库`);
 
-  const slimmed = deduped.map(slimRepo);
+  const slimmed = deduped.map((r) => ({
+    ...slimRepo(r),
+    hits: hitCounter.get(r.full_name)?.size || 0, // 被多少组关键词命中(佐证强度)
+  }));
 
   // 4. 写今日快照
   const todayMap = Object.fromEntries(slimmed.map((r) => [r.full_name, r.stars]));
@@ -228,6 +239,7 @@ async function main() {
         t.license = repo?.license?.spdx_id || null;
         t.topics = repo?.topics || [];
         t.url = repo?.html_url || `https://github.com/${t.full_name}`;
+        t.homepage = repo?.homepage || null; // HN 信号用它判断讨论帖是否指向项目官网
         // 新进榜判断:昨天 trending 榜里有没有它
         t.is_new = !prevTrendingSet.has(t.full_name);
       } catch (e) {
@@ -240,6 +252,24 @@ async function main() {
   } catch (e) {
     log(`⚠️ Trending 抓取失败: ${e?.message || e}`);
   }
+
+  // 10. Hacker News 热度信号(第二信号源:社区讨论注意力,对标 upvote 类产品)
+  log(`▶ 抓取 HN 热度信号(双榜 ${topDetail.length + trendingTop10.length} 个项目)...`);
+  const hnTargets = [...topDetail, ...trendingTop10];
+  let hnHit = 0;
+  for (const item of hnTargets) {
+    try {
+      const hn = await hnLookup(item.full_name, item.homepage);
+      if (hn) {
+        Object.assign(item, hn);
+        hnHit++;
+      }
+    } catch (e) {
+      // 单个失败不影响整体
+    }
+    await new Promise((r) => setTimeout(r, 1200)); // 对 HN API 限速
+  }
+  log(`✓ HN 信号完成: ${hnHit}/${hnTargets.length} 个项目有 HN 讨论`);
 
   // 产出 ranking 文件
   const rlStatus = rateLimitStatus();
