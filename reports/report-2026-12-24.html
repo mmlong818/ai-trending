@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026-12-24 AI 趋势日报 · AI 新项目崛起榜</title>
+<meta name="description" content="walidboulanouar/freefall 领跑(★42.7k) · 5 个新进榜">
+<meta property="og:title" content="2026-12-24 AI 趋势日报 · AI 新项目崛起榜">
+<meta property="og:description" content="walidboulanouar/freefall 领跑(★42.7k) · 5 个新进榜">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mmlong818.github.io/ai-trending/report-2026-12-24.html">
+<meta property="og:site_name" content="AI 新项目崛起榜">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" type="application/rss+xml" title="AI 新项目崛起榜" href="rss.xml">
+<style>
+:root{--bg:#fbfaf7;--surface:#ffffff;--border:#e8e5de;--ink:#1b1a17;--ink-2:#5c5951;--ink-3:#8f8b80;--accent:#b8451f;--accent-soft:#faf1ee;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,"Segoe UI","Noto Sans SC",sans-serif;--green:#2d7a4f;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;}
+a{color:var(--accent);text-decoration:none;}
+a:hover{text-decoration:underline;}
+.muted{color:var(--ink-3);font-size:14px;}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px;}
+.masthead{border-bottom:3px double var(--border);padding:24px 0 16px;margin-bottom:8px;}
+.masthead-inner{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;}
+.logo{margin:0;font-family:var(--serif);font-size:26px;font-weight:normal;}
+.logo a{color:var(--ink);}
+.tagline{margin:4px 0 0;color:var(--ink-2);font-size:13px;}
+.nav{display:flex;gap:18px;font-size:14px;}
+.nav-item{color:var(--ink-2);}
+.nav-item.active{color:var(--accent);font-weight:600;}
+.foot{border-top:3px double var(--border);margin-top:48px;padding:20px 0;font-size:13px;color:var(--ink-3);text-align:center;}
+.foot a{color:var(--ink-2);}
+.pv-line{color:var(--ink-2);font-size:13px;font-variant-numeric:tabular-nums;}
+.pv-line span{color:var(--accent);font-weight:600;}
+main{padding:16px 0 32px;}
+.hero{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:28px 28px 24px;margin:8px 0 28px;}
+.hero-date{margin:0;color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums;}
+.hero-title{font-family:var(--serif);font-size:28px;font-weight:normal;margin:8px 0 6px;line-height:1.3;}
+.hero-title a{color:var(--ink);}
+.hero-sub{margin:0 0 14px;color:var(--ink-2);font-size:15px;}
+.hero-cta{display:inline-block;background:var(--accent);color:#fff;padding:8px 18px;border-radius:6px;font-size:14px;}
+.hero-cta:hover{background:#9c3a19;text-decoration:none;}
+.section-title{font-family:var(--serif);font-size:20px;font-weight:normal;border-bottom:1px solid var(--border);padding-bottom:8px;margin:32px 0 16px;}
+.section-title .count{color:var(--ink-3);font-size:14px;font-family:var(--sans);}
+.page-title{font-family:var(--serif);font-size:26px;font-weight:normal;margin:8px 0 20px;}
+.day-title{font-family:var(--serif);font-size:24px;font-weight:normal;margin:8px 0 16px;}
+.breadcrumbs{font-size:13px;color:var(--ink-3);margin:4px 0 8px;}
+.banner{background:var(--accent-soft);border:1px solid #e8c9c0;border-radius:8px;padding:12px 16px;margin:12px 0 20px;font-size:14px;}
+.feed{display:flex;flex-direction:column;gap:0;}
+.feed-card{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--border);}
+.feed-date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums;min-width:90px;padding-top:2px;}
+.feed-title{color:var(--ink);font-weight:600;}
+.feed-title:hover{color:var(--accent);}
+.feed-sub{margin:2px 0 0;color:var(--ink-3);font-size:13px;}
+.archive-link{margin:28px 0;text-align:center;}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:14px;}
+.card-changed{border-left:4px solid var(--accent);}
+.card-watched{border-left:4px solid #c9a227;}
+.card-error{border-left:4px solid #c0392b;}
+.card-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+.card-title{font-size:16px;font-weight:600;}
+.card-title a{color:var(--ink);}
+.card-title a:hover{color:var(--accent);}
+.card-title .rank{color:var(--ink-3);margin-right:6px;}
+.card-stats{display:flex;gap:14px;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.stat-delta{color:var(--green);font-weight:600;}
+.stat-stars{color:#c9a227;}
+.desc{color:var(--ink-2);margin:8px 0 0;font-size:14px;}
+.intro{margin:12px 0 8px;padding:12px 14px;background:var(--bg);border-radius:8px;font-size:14.5px;}
+.intro p{margin:0 0 8px;}
+.intro p:last-child{margin-bottom:0;}
+.intro strong{color:var(--accent);}
+.card-meta{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--ink-3);margin-top:10px;}
+.gh-link{margin-left:auto;color:var(--accent);}
+.topics{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;}
+.topic{font-size:11px;padding:2px 8px;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--ink-3);}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;background:var(--bg);border:1px solid var(--border);margin-left:6px;font-weight:normal;vertical-align:middle;}
+.badge-new{color:var(--accent);border-color:var(--accent);}
+.badge-base{color:var(--ink-3);border-color:var(--ink-3);}
+.badge-hot{color:#c0392b;border-color:#c0392b;}
+.badge-rank{color:var(--green);border-color:var(--green);}
+.badge-err{color:#c0392b;border-color:#c0392b;}
+.table-wrap{overflow-x:auto;}
+table{width:100%;border-collapse:collapse;font-size:14px;}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--border);}
+th{color:var(--ink-3);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px;white-space:nowrap;}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.col-rank{color:var(--ink-3);width:32px;}
+td a{color:var(--accent);}
+.brief{color:var(--ink-2);font-size:13px;line-height:1.5;min-width:230px;max-width:360px;}
+.meta-section ul{list-style:none;padding:0;font-size:14px;color:var(--ink-2);}
+.meta-section li{padding:4px 0;}
+.meta-section strong{color:var(--ink);}
+.search-box{margin:0 0 28px;}
+.search-box input{width:100%;padding:10px 14px;border:1px solid var(--border);border-radius:8px;font-size:15px;background:var(--surface);color:var(--ink);font-family:var(--sans);}
+.search-box input:focus{outline:none;border-color:var(--accent);}
+.search-results{margin-top:8px;}
+.search-hit{display:block;padding:8px 12px;border-bottom:1px solid var(--border);font-size:14px;}
+.search-hit:hover{background:var(--accent-soft);text-decoration:none;}
+.cal-month{margin-bottom:36px;}
+.cal-title{font-family:var(--serif);font-size:18px;font-weight:normal;margin:0 0 12px;}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;}
+.cal-dow{text-align:center;font-size:12px;color:var(--ink-3);padding:4px 0;font-weight:600;}
+.cal-cell{min-height:64px;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:6px;display:flex;flex-direction:column;justify-content:space-between;font-size:13px;}
+.cal-cell.empty{background:transparent;border:1px dashed var(--border);opacity:.4;}
+.cal-cell.has-report{color:var(--ink);}
+.cal-cell.has-report:hover{border-color:var(--accent);text-decoration:none;background:var(--accent-soft);}
+.cal-day{font-variant-numeric:tabular-nums;color:var(--ink-2);}
+.cal-count{font-size:11px;color:var(--accent);}
+.dual-section{display:flex;gap:28px;margin:8px 0 28px;}
+.dual-col{flex:1;min-width:0;}
+.dual-desc{color:var(--ink-3);font-size:13px;margin:0 0 12px;}
+.mini-list{display:flex;flex-direction:column;gap:0;}
+.mini-card{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;margin-bottom:6px;color:var(--ink);background:var(--surface);}
+.mini-card:hover{border-color:var(--accent);background:var(--accent-soft);text-decoration:none;}
+.mini-rank{color:var(--ink-3);font-size:15px;font-weight:600;min-width:18px;text-align:center;font-variant-numeric:tabular-nums;}
+.mini-name{flex:1;font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.mini-delta{color:var(--green);font-weight:600;font-size:14px;font-variant-numeric:tabular-nums;}
+.mini-stars{color:#c9a227;font-size:13px;font-variant-numeric:tabular-nums;}
+.mini-new{border-left:3px solid var(--accent);}
+.mini-brief{margin:-2px 0 8px 12px;color:var(--ink-3);font-size:12px;line-height:1.45;padding-left:28px;}
+.sig-cell{white-space:nowrap;}
+.sig{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;font-weight:600;white-space:nowrap;}
+.sig-hit{background:#fff7ed;color:#b8451f;border:1px solid #f0cdbb;}
+.sig-hn{background:#fff4e0;color:#c2601a;border:1px solid #f2d2a0;text-decoration:none;}
+a.sig-hn:hover{background:#ffe8c7;text-decoration:none;}
+.badge-sig{color:#b8451f;border-color:#f0cdbb;background:#fff7ed;}
+.badge-hn{color:#c2601a;border-color:#f2d2a0;background:#fff4e0;}
+.src-link{font-weight:600;}
+.tiny{color:var(--ink);font-size:13px;width:190px;min-width:160px;max-width:200px;}
+.sig-meta:empty{display:none;}
+.wk-gap{font-size:11px;color:var(--accent);border:1px solid #e8c9c0;border-radius:8px;padding:0 6px;margin-left:8px;font-family:var(--sans);}
+/* 双榜表格 9 列,720px 正文栏放不下:窄屏靠横向滚动,641px 以上让表格突破栏宽(两侧各留 20px,最宽 1200px 居中) */
+@media(min-width:641px){.table-wrap{width:min(1200px,100vw - 40px);margin-left:calc((100% - min(1200px,100vw - 40px))/2);}}
+.wk-day{margin-bottom:24px;}
+.wk-date{font-family:var(--serif);font-size:17px;margin:0 0 8px;}
+.wk-date a{color:var(--ink);}
+.wk-cols{display:flex;gap:20px;flex-wrap:wrap;}
+.wk-col{flex:1;min-width:260px;}
+.wk-col h4{margin:0 0 8px;font-size:14px;color:var(--ink-2);}
+.wk-list{list-style:none;margin:0;padding:0;}
+.wk-list li{display:flex;align-items:center;gap:10px;padding:7px 10px;border-bottom:1px solid var(--border);font-size:14px;}
+.wk-rank{color:var(--ink-3);min-width:16px;text-align:center;font-variant-numeric:tabular-nums;}
+.wk-list a{color:var(--ink);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.wk-list a:hover{color:var(--accent);}
+.wk-delta{color:var(--green);font-weight:600;font-variant-numeric:tabular-nums;}
+.wk-stars{color:#c9a227;font-variant-numeric:tabular-nums;}
+.wk-new{list-style:none;padding:0;}
+.wk-new li{display:flex;align-items:center;gap:14px;padding:8px 0;border-bottom:1px solid var(--border);font-size:14px;}
+.wk-new a{color:var(--ink);font-weight:600;min-width:260px;}
+.wk-new a:hover{color:var(--accent);}
+.wk-meta{color:var(--ink-3);font-size:13px;}
+.wk-best{background:var(--accent-soft);border:1px solid #e8c9c0;border-radius:8px;padding:10px 14px;font-size:14px;}
+@media(max-width:640px){.masthead-inner{flex-direction:column;align-items:flex-start;}.logo{font-size:22px;}.hero-title{font-size:23px;}.nav{flex-wrap:wrap;gap:14px;}.feed-date{min-width:78px;}.cal-cell{min-height:52px;font-size:11px;}td .feed-sub{display:none;}.brief,.col-brief,.tiny,.col-tiny{display:none;}th.col-brief,th.col-tiny{display:none;}.sig-cell{white-space:normal;}.wk-cols{flex-direction:column;}}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <div class="brand">
+      <h1 class="logo">🔥 <a href="index.html">AI 新项目崛起榜</a></h1>
+      <p class="tagline">每天发现近 60 天新建、星数最高的 AI 项目</p>
+    </div>
+    <nav class="nav"><a class="nav-item " href="index.html">首页</a><a class="nav-item " href="weekly.html">周报</a><a class="nav-item " href="companies.html">组织</a><a class="nav-item " href="archive.html">存档</a><a class="nav-item " href="https://github.com/mmlong818/ai-trending">源码</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="breadcrumbs"><a href="index.html">首页</a> / <a href="archive.html">存档</a> / 2026-12-24</p>
+  <h2 class="day-title">2026-12-24 AI 趋势日报</h2>
+  <div class="banner">⚠️ <strong>含 12 天累计</strong>:上一期为 2026-12-12,中间缺测。崛起榜「日涨星」是 2026-12-12 → 2026-12-24 的累计值;涨星榜「今日新增」仍是 GitHub Trending 当日数据。</div><section><h2 class="section-title">🔥 今日涨星榜 <span class="count">GitHub Trending · 按今日新增星</span></h2>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>项目</th><th class="col-tiny">速览</th><th class="col-brief">简介</th><th>今日新增</th><th>总星数</th><th class="col-sig">信号</th><th>语言</th><th>状态</th></tr></thead>
+    <tbody><tr><td class="col-rank">1</td>
+      <td><a href="https://github.com/stablyai/orca" target="_blank" rel="noopener">stablyai/orca</a></td>
+      <td class="tiny">开源的「智能体开发环境」（ADE）</td>
+      <td class="brief">Orca 是开源的「智能体开发环境」（ADE）：在你自己的电脑或远程机器上跑一队机器人，底层用你已订阅的 Claude Code、Codex 等，桌面端与手机端共用同一批任务线程。</td>
+      <td class="num">+3015</td>
+      <td class="num">★ 210.7k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>TypeScript</td><td>🆕</td></tr><tr><td class="col-rank">2</td>
+      <td><a href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener">NVIDIA/NOCA</a></td>
+      <td class="tiny">英伟达开源的「开放计算机智能体」及命令行工具</td>
+      <td class="brief">NOCA 是英伟达开源的「开放计算机智能体」及命令行工具：在一个终端里把任务派给隔离目标机上的智能体，让它操作桌面应用、浏览器和终端，面向研究「AI 如何安全地使用计算机」。</td>
+      <td class="num">+1654</td>
+      <td class="num">★ 12.3k</td>
+      <td class="sig-cell"><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=50986171" target="_blank" rel="noopener" title="Nvidia Open Computer Agent (NOCA)">HN 28</a></td>
+      <td>Python</td><td>🆕</td></tr><tr><td class="col-rank">3</td>
+      <td><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener">kalil0321/reverse-api-engineer</a></td>
+      <td class="tiny">把任意网站「逆向」成类型化 API 客户端的工具</td>
+      <td class="brief">reverse-api-engineer 是把任意网站「逆向」成类型化 API 客户端的工具：给它一个网址和目标，浏览器由你或 AI 智能体操作访问，抓下网络请求存成 HAR，再让模型读懂流量、写出可直接运行的客户…</td>
+      <td class="num">+1391</td>
+      <td class="num">★ 10k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>Python</td><td>🆕</td></tr><tr><td class="col-rank">4</td>
+      <td><a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener">pingdotgg/t3code</a></td>
+      <td class="tiny">开源的「编程智能体控制平面」</td>
+      <td class="brief">T3 Code 是开源的「编程智能体控制平面」：智能体跑在你自己的机器上，它提供一个统一而流畅的界面——在工位上开一个线程，换个地方用手机批准下一步，用的就是你自己的订阅。</td>
+      <td class="num">+1050</td>
+      <td class="num">★ 111k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>TypeScript</td><td>🆕</td></tr><tr><td class="col-rank">5</td>
+      <td><a href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener">google-gemini/demolab</a></td>
+      <td class="tiny">Gemini 团队公开的一套智能体技能库</td>
+      <td class="brief">DemoLab 是 Gemini 团队公开的一套智能体技能库：收录他们为设计和搭建出挑的应用、网页界面与交互 Demo 而打造并测试过的创意、前端与实验性技能，可用来复现 Gemini 模型的演示。</td>
+      <td class="num">+550</td>
+      <td class="num">★ 9.4k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>JavaScript</td><td>🆕</td></tr><tr><td class="col-rank">6</td>
+      <td><a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener">alibaba/open-code-review</a></td>
+      <td class="tiny">阿里开源的 AI 代码评审命令行工具</td>
+      <td class="brief">Open Code Review 是阿里开源的 AI 代码评审命令行工具：前身是阿里内部近两年服务数万名开发者的官方评审助手，读取 Git diff，交给带工具调用能力的智能体，产出逐行定位的结构化评审意见。</td>
+      <td class="num">+440</td>
+      <td class="num">★ 60.8k</td>
+      <td class="sig-cell"><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=48406358" target="_blank" rel="noopener" title="Open Code Review – An AI-powered code review CLI tool">HN 284</a></td>
+      <td>Go</td><td>🆕</td></tr><tr><td class="col-rank">7</td>
+      <td><a href="https://github.com/earendil-works/pi" target="_blank" rel="noopener">earendil-works/pi</a></td>
+      <td class="tiny">一个极简而可扩展的智能体框架（harness）</td>
+      <td class="brief">Pi 是一个极简而可扩展的智能体框架（harness）：提供统一的 LLM 接口、智能体循环、终端界面和编程智能体 CLI，核心理念是「让 Pi 适应你的工作流，而不是反过来」。</td>
+      <td class="num">+424</td>
+      <td class="num">★ 129.4k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>TypeScript</td><td>🆕</td></tr><tr><td class="col-rank">8</td>
+      <td><a href="https://github.com/anthropics/skills" target="_blank" rel="noopener">anthropics/skills</a></td>
+      <td class="tiny">Anthropic 官方的智能体技能示例仓库</td>
+      <td class="brief">skills 是 Anthropic 官方的智能体技能示例仓库：技能是装着指令、脚本和资源的文件夹，Claude 在执行专门任务时动态加载，把「怎么做文档、怎么按公司规范分析数据」这类流程变成可复用的能力。</td>
+      <td class="num">+417</td>
+      <td class="num">★ 211.9k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>Python</td><td>🆕</td></tr><tr><td class="col-rank">9</td>
+      <td><a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener">Thysrael/Horizon</a></td>
+      <td class="tiny">自托管的 AI 新闻雷达</td>
+      <td class="brief">Horizon 是自托管的 AI 新闻雷达：把 RSS、Hacker News、Reddit、Telegram、X、GitHub 等来源聚到一处，由大模型收集、过滤、去重并打分，每天生成一份英文或中文的简报。</td>
+      <td class="num">+360</td>
+      <td class="num">★ 16.9k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>Python</td><td>🆕</td></tr><tr><td class="col-rank">10</td>
+      <td><a href="https://github.com/google/skills" target="_blank" rel="noopener">google/skills</a></td>
+      <td class="tiny">Google 官方出品的智能体技能库</td>
+      <td class="brief">skills 是 Google 官方出品的智能体技能库：面向 Google 产品与技术（含 Google Cloud），装进编程智能体后，让它按官方配方操作 GCP、搭方案、写代码。</td>
+      <td class="num">+265</td>
+      <td class="num">★ 27.4k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>Python</td><td>🆕</td></tr></tbody></table></div></section><section><h2 class="section-title">🆕 涨星榜新进榜详解</h2><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#1</span>
+      <a href="https://github.com/stablyai/orca" target="_blank" rel="noopener">stablyai/orca</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+3015</span><span class="stat-stars">★ 210.7k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:Orca 是开源的「智能体开发环境」（ADE）：在你自己的电脑或远程机器上跑一队机器人，底层用你已订阅的 Claude Code、Codex 等，桌面端与手机端共用同一批任务线程。</p><p><strong>哪里好</strong>:「自带一切」——用的是你自己的订阅、机器和工具；在 Slack、Linear、GitHub 里招呼机器人去修 bug，回来就能拿到一个带测试的 PR，并可随时在 Orca 里审查或接手；MIT 许可，有中文 README。</p><p><strong>应用场景</strong>:把日常修 bug 和小需求派给机器人异步处理；出门用手机批准命令、查看 diff；把散落在多个工具里的编程智能体收进同一个入口来编排。</p></div>
+  <div class="card-meta">
+    <span>TypeScript</span>
+    <span>MIT</span>
+    <span>建于 2026-03-17</span>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/stablyai/orca" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">ade</span><span class="topic">agent-ide</span><span class="topic">ai-agents</span><span class="topic">automation</span><span class="topic">bot</span><span class="topic">claude-code</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#2</span>
+      <a href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener">NVIDIA/NOCA</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+1654</span><span class="stat-stars">★ 12.3k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:NOCA 是英伟达开源的「开放计算机智能体」及命令行工具：在一个终端里把任务派给隔离目标机上的智能体，让它操作桌面应用、浏览器和终端，面向研究「AI 如何安全地使用计算机」。</p><p><strong>哪里好</strong>:实验可拆解、可复现——规划与执行可换用不同模型，工具审批、动作记录和结果都能事后检查；智能体沙箱与目标机分离，沙箱由 NVIDIA OpenShell 提供，带文件系统和网络的运行时管控。</p><p><strong>应用场景</strong>:研究计算机使用智能体的安全边界与管控手段；批量做跨桌面的自动化实验；对比不同模型在真实 GUI 任务上的表现；需要可审计、可回放的电脑操作记录时。</p></div>
+  <div class="card-meta">
+    <span>Python</span>
+    <span>Apache-2.0</span>
+    <span>建于 2026-07-21</span>
+    <span class="sig-meta"><a class="badge badge-hn" href="https://news.ycombinator.com/item?id=50986171" target="_blank" rel="noopener" title="Nvidia Open Computer Agent (NOCA)">HN 28↑ · 1评</a></span>
+    <a class="gh-link src-link" href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#3</span>
+      <a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener">kalil0321/reverse-api-engineer</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+1391</span><span class="stat-stars">★ 10k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:reverse-api-engineer 是把任意网站「逆向」成类型化 API 客户端的工具：给它一个网址和目标，浏览器由你或 AI 智能体操作访问，抓下网络请求存成 HAR，再让模型读懂流量、写出可直接运行的客户端代码。</p><p><strong>哪里好</strong>:免去手动开 DevTools、复制 cURL 再拼客户端的苦活；可生成 Python、TypeScript、Go、Java 等十种语言的客户端；默认的智能体模式可对接 Claude Code、Codex、Cursor、OpenCode；另有桌面预览版。</p><p><strong>应用场景</strong>:网站没有开放 API 时快速做出可用的客户端；配合编程智能体做数据接入；给内部系统补一层类型安全的调用封装。请仅用于你有权访问的站点并遵守其服务条款。</p></div>
+  <div class="card-meta">
+    <span>Python</span>
+    <span>MIT</span>
+    <span>建于 2025-12-23</span>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#4</span>
+      <a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener">pingdotgg/t3code</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+1050</span><span class="stat-stars">★ 111k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:T3 Code 是开源的「编程智能体控制平面」：智能体跑在你自己的机器上，它提供一个统一而流畅的界面——在工位上开一个线程，换个地方用手机批准下一步，用的就是你自己的订阅。</p><p><strong>哪里好</strong>:驱动的是你已登录的 Claude Code、Codex、Copilot 等智能体及任何 ACP 智能体；线程中途可换模型，也能让 Claude 把任务转交 Codex；内置 Git，每个线程可用独立 worktree，看完 diff 一键提交、推送、开 PR。</p><p><strong>应用场景</strong>:多个编程智能体的重度用户把工具收进一个入口；离开工位后用手机遥控长任务；通过局域网或 Tailscale 远程操作开发机；多个任务各占一个工作区并行推进。</p></div>
+  <div class="card-meta">
+    <span>TypeScript</span>
+    <span>MIT</span>
+    <span>建于 2026-02-08</span>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">agent-orchestration</span><span class="topic">agents</span><span class="topic">ai</span><span class="topic">chatgpt</span><span class="topic">claude</span><span class="topic">claude-code</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#5</span>
+      <a href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener">google-gemini/demolab</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+550</span><span class="stat-stars">★ 9.4k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:DemoLab 是 Gemini 团队公开的一套智能体技能库：收录他们为设计和搭建出挑的应用、网页界面与交互 Demo 而打造并测试过的创意、前端与实验性技能，可用来复现 Gemini 模型的演示。</p><p><strong>哪里好</strong>:技能遵循开放的 Agent Skills 标准，按需加载、不撑大每次提示；现有 deep-research（并行子智能体深研、给出带引用的报告）、前端设计、视差叙事网站、研究图表四项技能，README 给出了团队自报的盲评偏好数据。</p><p><strong>应用场景</strong>:给自己的编程智能体装上「研究 + 设计 + 可视化」的组合技；学习官方团队怎样写高质量技能；复现 Gemini 新模型的演示效果。</p></div>
+  <div class="card-meta">
+    <span>JavaScript</span>
+    <span>Apache-2.0</span>
+    <span>建于 2026-10-20</span>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#6</span>
+      <a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener">alibaba/open-code-review</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+440</span><span class="stat-stars">★ 60.8k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:Open Code Review 是阿里开源的 AI 代码评审命令行工具：前身是阿里内部近两年服务数万名开发者的官方评审助手，读取 Git diff，交给带工具调用能力的智能体，产出逐行定位的结构化评审意见。</p><p><strong>哪里好</strong>:采用「确定性工程 × 智能体」混合架构：该评审哪些文件等关键步骤由工程逻辑硬约束，解决通用智能体评审时漏文件、位置漂移、质量不稳的问题；智能体可读完整文件、检索代码库获取上下文；内置多语言安全规则。</p><p><strong>应用场景</strong>:接入 CI 为大规模 PR 做日常评审；接手陌生代码库时用 ocr scan 全量审计；作为通用编程智能体评审之外的专用方案对比试用。</p></div>
+  <div class="card-meta">
+    <span>Go</span>
+    <span>Apache-2.0</span>
+    <span>建于 2026-05-18</span>
+    <span class="sig-meta"><a class="badge badge-hn" href="https://news.ycombinator.com/item?id=48406358" target="_blank" rel="noopener" title="Open Code Review – An AI-powered code review CLI tool">HN 284↑ · 73评</a></span>
+    <a class="gh-link src-link" href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">agent</span><span class="topic">agent-skills</span><span class="topic">code-review</span><span class="topic">code-review-assistant</span><span class="topic">harness</span><span class="topic">repository-level-context</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#7</span>
+      <a href="https://github.com/earendil-works/pi" target="_blank" rel="noopener">earendil-works/pi</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+424</span><span class="stat-stars">★ 129.4k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:Pi 是一个极简而可扩展的智能体框架（harness）：提供统一的 LLM 接口、智能体循环、终端界面和编程智能体 CLI，核心理念是「让 Pi 适应你的工作流，而不是反过来」。</p><p><strong>哪里好</strong>:扩展、技能、提示模板、主题都可自定义，打包成 Pi 包经 npm 或 git 分享；默认够用，但刻意不带子智能体和计划模式——想要就让 Pi 自己写，或装别人的包；可交互使用，也可自动化、RPC 远程控制或用 TypeScript SDK 二次开发。</p><p><strong>应用场景</strong>:想从零打磨一套专属编程智能体的开发者；把智能体嵌进自家产品的工程化场景；学习「少内置、多组合」的框架设计；OpenClaw 等项目已在真实产品中集成。</p></div>
+  <div class="card-meta">
+    <span>TypeScript</span>
+    <span>MIT</span>
+    <span>建于 2025-08-09</span>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/earendil-works/pi" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#8</span>
+      <a href="https://github.com/anthropics/skills" target="_blank" rel="noopener">anthropics/skills</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+417</span><span class="stat-stars">★ 211.9k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:skills 是 Anthropic 官方的智能体技能示例仓库：技能是装着指令、脚本和资源的文件夹，Claude 在执行专门任务时动态加载，把「怎么做文档、怎么按公司规范分析数据」这类流程变成可复用的能力。</p><p><strong>哪里好</strong>:覆盖从创意（美术、音乐、设计）到技术（网页应用测试、MCP 服务器生成）再到企业流程；每个技能自成一个目录、以 SKILL.md 为核心，多数以 Apache 2.0 开源，其中 docx、pdf、pptx、xlsx 四个技能正是 Claude 文档能力背后的实现。</p><p><strong>应用场景</strong>:写自定义技能时找范例与模式；直接借用文档类技能处理 Office 与 PDF；了解 Claude 技能系统的组织方式。官方声明仅供演示与教学，关键任务前请充分测试。</p></div>
+  <div class="card-meta">
+    <span>Python</span>
+    
+    <span>建于 2025-09-22</span>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/anthropics/skills" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">agent-skills</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#9</span>
+      <a href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener">Thysrael/Horizon</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+360</span><span class="stat-stars">★ 16.9k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:Horizon 是自托管的 AI 新闻雷达：把 RSS、Hacker News、Reddit、Telegram、X、GitHub 等来源聚到一处，由大模型收集、过滤、去重并打分，每天生成一份英文或中文的简报。</p><p><strong>哪里好</strong>:核心是「处理档案」：每类内容配一套 0–10 分的评分标准和输出结构——快讯要「为什么重要」、技术长文要「我能怎么用」；复制档案目录改 Markdown 即可定制，可设篇幅配额，并能通过 MCP 让 AI 助手分步调用。</p><p><strong>应用场景</strong>:替代手动刷一堆信息流，每天只读一份按自己口味挑过的简报；给团队做垂直领域的情报雷达；简报可推送到 GitHub Pages、邮件、微信或 Webhook。</p></div>
+  <div class="card-meta">
+    <span>Python</span>
+    <span>MIT</span>
+    <span>建于 2026-02-20</span>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">aggregator</span><span class="topic">feishu-bot</span><span class="topic">llm</span><span class="topic">mcp</span><span class="topic">news</span><span class="topic">openclaw</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#10</span>
+      <a href="https://github.com/google/skills" target="_blank" rel="noopener">google/skills</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+265</span><span class="stat-stars">★ 27.4k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:skills 是 Google 官方出品的智能体技能库：面向 Google 产品与技术（含 Google Cloud），装进编程智能体后，让它按官方配方操作 GCP、搭方案、写代码。</p><p><strong>哪里好</strong>:一行 npx skills add google/skills 即可安装，npx skills update 统一更新并清理过时技能；内容从 GCP 入门（IAM 认证授权、基础环境搭建）到跨产品方案（在 GCP 上部署智能体、企业检索 RAG、多智能体安全网关等）。</p><p><strong>应用场景</strong>:让 Claude Code 等智能体按 Google 官方套路开云资源、搭 RAG；团队统一 GCP 操作规范；学习大厂如何组织面向云产品的技能库。</p></div>
+  <div class="card-meta">
+    <span>Python</span>
+    <span>Apache-2.0</span>
+    <span>建于 2026-03-31</span>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/google/skills" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">google</span><span class="topic">googlecloud</span><span class="topic">skills</span></div>
+</article></section><section><h2 class="section-title">🚀 新项目崛起榜 <span class="count">近60天新建 · 按总星</span></h2>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>项目</th><th class="col-tiny">速览</th><th class="col-brief">简介</th><th>总星数</th><th>日涨星</th><th class="col-sig">信号</th><th>语言</th><th>状态</th></tr></thead>
+    <tbody><tr><td class="col-rank">1</td>
+      <td><a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">walidboulanouar/freefall</a></td>
+      <td class="tiny">开源的「语音 + 屏幕」桌面智能体</td>
+      <td class="brief">freefall 是开源的「语音 + 屏幕」桌面智能体：自称 OpenAI Skydive 的头号开源替代，口号是「你说，它来点」——边听你说话边把屏幕画面和语音流式送给模型，话没说完就已开始动手。</td>
+      <td class="num">★ 42.7k</td>
+      <td class="num">+42686</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 5 组关键词同时命中">🎯 5 组</span></td>
+      <td>Python</td><td>🆕</td></tr><tr><td class="col-rank">2</td>
+      <td><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a></td>
+      <td class="tiny">一个约 1.7MB 的纯 Rust 无头 3D 多面体建模引擎</td>
+      <td class="brief">Sculta 是一个约 1.7MB 的纯 Rust 无头 3D 多面体建模引擎,专为 AI 智能体打造,定位是&quot;无头 Blender 的独立替代品&quot;:提供 B-rep 建模、CLI、WASM 与 MCP 服务器。</td>
+      <td class="num">★ 37.5k</td>
+      <td class="num">+18944</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 2 组关键词同时命中">🎯 2 组</span></td>
+      <td>Rust</td><td>🔥</td></tr><tr><td class="col-rank">3</td>
+      <td><a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">heydamir/unslop</a></td>
+      <td class="tiny">一个&quot;去 AI 味&quot;的 Claude 技能…</td>
+      <td class="brief">unslop 是一个&quot;去 AI 味&quot;的 Claude 技能(支持 Claude Code、Codex、Google Antigravity):把一眼 AI 生成的界面改造成有自己性格的设计——先找出紫渐变、发光、e…</td>
+      <td class="num">★ 33.6k</td>
+      <td class="num">+4332</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 2 组关键词同时命中">🎯 2 组</span></td>
+      <td>JavaScript</td><td>🔥</td></tr><tr><td class="col-rank">4</td>
+      <td><a href="https://github.com/deepseek-ai/dsh-superagent-prototype" target="_blank" rel="noopener">deepseek-ai/dsh-superagent-prototype</a></td>
+      <td class="tiny">DeepSeek 团队开源的&quot;超级智能体&quot;研究原型</td>
+      <td class="brief">dsh-superagent 是 DeepSeek 团队开源的&quot;超级智能体&quot;研究原型,配套论文《Exploring Super-agent Design: Towards a More Autonomous Age…</td>
+      <td class="num">★ 25.7k</td>
+      <td class="num">+317</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 2 组关键词同时命中">🎯 2 组</span><br><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=50316116" target="_blank" rel="noopener" title="DeepSeek open-sources dsh-superagent, a coding agent largely built by agents">HN 11</a></td>
+      <td>TypeScript</td><td>🔥</td></tr><tr><td class="col-rank">5</td>
+      <td><a href="https://github.com/the-shop/mitnc" target="_blank" rel="noopener">the-shop/mitnc</a></td>
+      <td class="tiny">一份针对 AI 实验室的行为型开源许可证…</td>
+      <td class="brief">mitnc 是一份针对 AI 实验室的行为型开源许可证（MITNC-1.1，「MIT + No Capture」）：对其他所有人保留 MIT 式的宽松授权——可用、可改、可分发甚至可售卖，只把「被排除方」拒之门外。</td>
+      <td class="num">★ 24.1k</td>
+      <td class="num">+24083</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 1 组关键词同时命中">🎯 1 组</span><br><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=50966598" target="_blank" rel="noopener" title="MIT + NO CLAUDE License (MITNC-1.0)">HN 2163</a></td>
+      <td></td><td>🆕</td></tr><tr><td class="col-rank">6</td>
+      <td><a href="https://github.com/JuneYaooo/rea-video" target="_blank" rel="noopener">JuneYaooo/rea-video</a></td>
+      <td class="tiny">一个视频逆向分析技能</td>
+      <td class="brief">rea-video 是一个视频逆向分析技能:对任何视频逐镜头拆解——判断每个镜头是实拍、AI 生成还是代码做的,并告诉你怎么复刻;拆解结果按开放的 VIDEO.md 格式输出,中文作者出品。</td>
+      <td class="num">★ 21.7k</td>
+      <td class="num">+3412</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 3 组关键词同时命中">🎯 3 组</span></td>
+      <td>Python</td><td>🔥</td></tr><tr><td class="col-rank">7</td>
+      <td><a href="https://github.com/janestreet/agent_skills" target="_blank" rel="noopener">janestreet/agent_skills</a></td>
+      <td class="tiny">传奇量化巨头 Jane Street 开源的智能体技能合集</td>
+      <td class="brief">agent_skills 是传奇量化巨头 Jane Street 开源的智能体技能合集:每个技能一个 SKILL.md 目录,首发 socratic-tutor——把任意 LLM 变成严格的苏格拉底式私人导师。</td>
+      <td class="num">★ 21.6k</td>
+      <td class="num">+3225</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 1 组关键词同时命中">🎯 1 组</span></td>
+      <td></td><td>🔥</td></tr><tr><td class="col-rank">8</td>
+      <td><a href="https://github.com/ersinkoc/phonebox" target="_blank" rel="noopener">ersinkoc/phonebox</a></td>
+      <td class="tiny">把闲置安卓手机变成电脑桌面小屏的工具</td>
+      <td class="brief">PhoneBox 是把闲置安卓手机变成电脑桌面小屏的工具：手机端是全屏 Android 应用，电脑端是一个小型代理程序，用来显示电脑状态、AI 编程额度与会话、音乐和触控按钮，支持 Windows、Linux 和…</td>
+      <td class="num">★ 19.6k</td>
+      <td class="num">+4230</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 2 组关键词同时命中">🎯 2 组</span></td>
+      <td>JavaScript</td><td>🆕</td></tr><tr><td class="col-rank">9</td>
+      <td><a href="https://github.com/microsoft/FreeHand" target="_blank" rel="noopener">microsoft/FreeHand</a></td>
+      <td class="tiny">微软开源的极简智能体框架（harness）</td>
+      <td class="brief">FreeHand 是微软开源的极简智能体框架（harness）：把「苦涩的教训」用到框架上——只给模型约 200 词的运行时说明、一个 bash 工具和对自身上下文的管理权，其余决策全部交给模型。</td>
+      <td class="num">★ 14.5k</td>
+      <td class="num">+4002</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 1 组关键词同时命中">🎯 1 组</span><br><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=50770612" target="_blank" rel="noopener" title="FreeHand">HN 449</a></td>
+      <td>Python</td><td>🆕</td></tr><tr><td class="col-rank">10</td>
+      <td><a href="https://github.com/patch-gg/pixelfx" target="_blank" rel="noopener">patch-gg/pixelfx</a></td>
+      <td class="tiny">一套用代码写成的像素风特效库</td>
+      <td class="brief">pixelfx 是一套用代码写成的像素风特效库：244 个火焰、爆炸、魔法、天气、UI、拾取、小生物等特效与动画，每一个都是一小段代码，可在网页里直接播放、改色、镜像，也能导出精灵图给任意游戏引擎使用。</td>
+      <td class="num">★ 14k</td>
+      <td class="num">+1686</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 1 组关键词同时命中">🎯 1 组</span></td>
+      <td>JavaScript</td><td>🆕</td></tr></tbody></table></div></section><section><h2 class="section-title">🆕 崛起榜新进榜 / 重大变化</h2><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#1</span>
+      <a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">walidboulanouar/freefall</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+42686</span><span class="stat-stars">★ 42.7k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:freefall 是开源的「语音 + 屏幕」桌面智能体：自称 OpenAI Skydive 的头号开源替代，口号是「你说，它来点」——边听你说话边把屏幕画面和语音流式送给模型，话没说完就已开始动手。</p><p><strong>哪里好</strong>:不绑定模型，OpenAI、Anthropic、Gemini 或本机模型都行；快速判断交给小决策模型，大模型只负责规划；macOS 14+（Apple 芯片）已可用，Windows、Linux 为预览版；官方提醒谨防仿冒仓库。</p><p><strong>应用场景</strong>:用语音指挥电脑完成「点这里、填那里」的桌面操作；配合自选模型搭建本机屏幕智能体；研究语音加屏幕这类多模态智能体的交互方式，或作为同类产品的参考实现。</p></div>
+  <div class="card-meta">
+    <span>Python</span>
+    <span>MIT</span>
+    <span>建于 2026-12-15</span>
+    <span class="sig-meta"><span class="badge badge-sig">🎯 命中 5 组</span></span>
+    <a class="gh-link src-link" href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">ai-agent</span><span class="topic">claude</span><span class="topic">computer-use</span><span class="topic">desktop-agent</span><span class="topic">gemini</span><span class="topic">linux</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#2</span>
+      <a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a>
+      <span class="badge badge-hot">🔥 排名跃升 6→2 / 涨星加速 971→18944</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+18944</span><span class="stat-stars">★ 37.5k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:Sculta 是一个约 1.7MB 的纯 Rust 无头 3D 多面体建模引擎,专为 AI 智能体打造,定位是"无头 Blender 的独立替代品":提供 B-rep 建模、CLI、WASM 与 MCP 服务器。</p><p><strong>哪里好</strong>:用 1.7MB 的单一二进制替代 953MB 的 Blender 桌面套件和脆弱的 bpy 脚本;声明式管道语言(Sculta-Pipe)加语义化边/面选择器;默认严格的流形 CSG 布尔运算、事务性快照、内置零 GPU 渲染器——为智能体自动化建模而生。</p><p><strong>应用场景</strong>:让 AI 智能体直接进行 3D 建模与布尔运算;CI 中无 GPU 环境批量出渲染图;替代重量级 DCC 工具的轻量建模管线。</p></div>
+  <div class="card-meta">
+    <span>Rust</span>
+    <span>GPL-3.0</span>
+    <span>建于 2026-12-02</span>
+    <span class="sig-meta"><span class="badge badge-sig">🎯 命中 2 组</span></span>
+    <a class="gh-link src-link" href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">3d</span><span class="topic">3mf</span><span class="topic">ai-agents</span><span class="topic">cad</span><span class="topic">gltf</span><span class="topic">mcp</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#3</span>
+      <a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">heydamir/unslop</a>
+      <span class="badge badge-hot">🔥 涨星加速 423→4332</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+4332</span><span class="stat-stars">★ 33.6k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:unslop 是一个"去 AI 味"的 Claude 技能(支持 Claude Code、Codex、Google Antigravity):把一眼 AI 生成的界面改造成有自己性格的设计——先找出紫渐变、发光、emoji 标签、喊话式文案、间距不匀等典型"AI 味",再像设计师做红线评审那样逐轮修整。</p><p><strong>哪里好</strong>:不挑技术栈,任意前端代码都能处理;先诊断后改造,每轮像设计师 pass 一样有方向;来自 X 上走红的 Unslopping 系列,方法论经过大量实战检验;与 hallmark/impeccable 组成完整的"反 AI 味"军械库。</p><p><strong>应用场景</strong>:拯救 vibecoding 产出的原型页面;给 AI 生成的产品界面注入品牌个性;前端上线前的"去机器感"终审。</p></div>
+  <div class="card-meta">
+    <span>JavaScript</span>
+    <span>CC-BY-4.0</span>
+    <span>建于 2026-10-29</span>
+    <span class="sig-meta"><span class="badge badge-sig">🎯 命中 2 组</span></span>
+    <a class="gh-link src-link" href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#4</span>
+      <a href="https://github.com/deepseek-ai/dsh-superagent-prototype" target="_blank" rel="noopener">deepseek-ai/dsh-superagent-prototype</a>
+      <span class="badge badge-hot">🔥 涨星加速 28→317</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+317</span><span class="stat-stars">★ 25.7k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:dsh-superagent 是 DeepSeek 团队开源的"超级智能体"研究原型,配套论文《Exploring Super-agent Design: Towards a More Autonomous Agent System》:探索更自主的智能体系统形态,大量工程代码本身就由编程智能体写成。</p><p><strong>哪里好</strong>:一线大模型团队的一手智能体工程实践,从日常开发中生长出来的真实代码;坦率标注为研究参考而非官方产品,附使用注意事项;与 dsh 生态同源,可配合 dsh-our-free-model 等插件一起体验。</p><p><strong>应用场景</strong>:研究超智能体架构与自主性设计;基于其代码改造自己的智能体系统;观察 DeepSeek 如何用智能体写智能体的工程方法。</p></div>
+  <div class="card-meta">
+    <span>TypeScript</span>
+    <span>MIT</span>
+    <span>建于 2026-10-31</span>
+    <span class="sig-meta"><span class="badge badge-sig">🎯 命中 2 组</span><a class="badge badge-hn" href="https://news.ycombinator.com/item?id=50316116" target="_blank" rel="noopener" title="DeepSeek open-sources dsh-superagent, a coding agent largely built by agents">HN 11↑</a></span>
+    <a class="gh-link src-link" href="https://github.com/deepseek-ai/dsh-superagent-prototype" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#5</span>
+      <a href="https://github.com/the-shop/mitnc" target="_blank" rel="noopener">the-shop/mitnc</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+24083</span><span class="stat-stars">★ 24.1k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:mitnc 是一份针对 AI 实验室的行为型开源许可证（MITNC-1.1，「MIT + No Capture」）：对其他所有人保留 MIT 式的宽松授权——可用、可改、可分发甚至可售卖，只把「被排除方」拒之门外。</p><p><strong>哪里好</strong>:被排除方按行为而非点名认定：用公开作品训练通用模型，却又限制公众研究、或把前沿模型只开放给少数机构的实验室；对方停止该行为 30 天后授权自动恢复。条款写明 NC 指 No Capture 而非「禁止商用」，并保留了文本与数据挖掘权利。</p><p><strong>应用场景</strong>:想对 AI 训练表明立场的作者可参考或复用这份许可证；研究「行为型」开源授权的样本；选型依赖前请读懂其排除条款，是否采纳需结合自身情况判断。</p></div>
+  <div class="card-meta">
+    
+    <span>NOASSERTION</span>
+    <span>建于 2026-12-19</span>
+    <span class="sig-meta"><span class="badge badge-sig">🎯 命中 1 组</span><a class="badge badge-hn" href="https://news.ycombinator.com/item?id=50966598" target="_blank" rel="noopener" title="MIT + NO CLAUDE License (MITNC-1.0)">HN 2163↑ · 545评</a></span>
+    <a class="gh-link src-link" href="https://github.com/the-shop/mitnc" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#6</span>
+      <a href="https://github.com/JuneYaooo/rea-video" target="_blank" rel="noopener">JuneYaooo/rea-video</a>
+      <span class="badge badge-hot">🔥 涨星加速 371→3412</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+3412</span><span class="stat-stars">★ 21.7k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:rea-video 是一个视频逆向分析技能:对任何视频逐镜头拆解——判断每个镜头是实拍、AI 生成还是代码做的,并告诉你怎么复刻;拆解结果按开放的 VIDEO.md 格式输出,中文作者出品。</p><p><strong>哪里好</strong>:镜头级粒度还原制作手法,"看片"变"拆片";结论落在标准化 VIDEO.md,可直接作为智能体复刻的规格输入;对 AI 生成与代码生成的识别尤其切中当下创作生态。</p><p><strong>应用场景</strong>:短视频创作者研究爆款片的拍摄与 AI 手法;给编程智能体下复刻需求;影视与 AIGC 团队做内容竞品分析。</p></div>
+  <div class="card-meta">
+    <span>Python</span>
+    <span>Apache-2.0</span>
+    <span>建于 2026-10-29</span>
+    <span class="sig-meta"><span class="badge badge-sig">🎯 命中 3 组</span></span>
+    <a class="gh-link src-link" href="https://github.com/JuneYaooo/rea-video" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">agent-skills</span><span class="topic">ai-video</span><span class="topic">aigc-detection</span><span class="topic">claude-code</span><span class="topic">codex</span><span class="topic">ffmpeg</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#7</span>
+      <a href="https://github.com/janestreet/agent_skills" target="_blank" rel="noopener">janestreet/agent_skills</a>
+      <span class="badge badge-hot">🔥 涨星加速 147→3225</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+3225</span><span class="stat-stars">★ 21.6k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:agent_skills 是传奇量化巨头 Jane Street 开源的智能体技能合集:每个技能一个 SKILL.md 目录,首发 socratic-tutor——把任意 LLM 变成严格的苏格拉底式私人导师。</p><p><strong>哪里好</strong>:顶级量化机构出品,教学设计极其讲究:诊断测试→0-5 级技能图谱→单题提问→间隔复习→结业测评完整闭环;标准 SKILL.md 格式,主流智能体与聊天机器人通用。</p><p><strong>应用场景</strong>:用 Claude Code 等智能体系统地学习任意主题;团队培训与个人自学;SKILL.md 技能开发的权威范例。</p></div>
+  <div class="card-meta">
+    
+    <span>MIT</span>
+    <span>建于 2026-11-03</span>
+    <span class="sig-meta"><span class="badge badge-sig">🎯 命中 1 组</span></span>
+    <a class="gh-link src-link" href="https://github.com/janestreet/agent_skills" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#8</span>
+      <a href="https://github.com/ersinkoc/phonebox" target="_blank" rel="noopener">ersinkoc/phonebox</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+4230</span><span class="stat-stars">★ 19.6k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:PhoneBox 是把闲置安卓手机变成电脑桌面小屏的工具：手机端是全屏 Android 应用，电脑端是一个小型代理程序，用来显示电脑状态、AI 编程额度与会话、音乐和触控按钮，支持 Windows、Linux 和 macOS。</p><p><strong>哪里好</strong>:在浏览器里的可视化编辑器搭面板，内置 169 个小组件、36 套模板，支持多页与实时预览，多台手机可各用各的布局；USB 或 Wi-Fi 连接即可，无需 root、账号和云服务；界面有 25 种语言，含简体中文，MIT 许可。</p><p><strong>应用场景</strong>:一屏盯住 Claude、Codex 等工具的额度与重置时间；旧手机改成副屏看硬件监控和智能家居面板；作为 Stream Deck 的低成本替代。</p></div>
+  <div class="card-meta">
+    <span>JavaScript</span>
+    <span>MIT</span>
+    <span>建于 2026-11-07</span>
+    <span class="sig-meta"><span class="badge badge-sig">🎯 命中 2 组</span></span>
+    <a class="gh-link src-link" href="https://github.com/ersinkoc/phonebox" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">ai-coding</span><span class="topic">android</span><span class="topic">claude-code</span><span class="topic">codex</span><span class="topic">control-deck</span><span class="topic">dashboard</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#9</span>
+      <a href="https://github.com/microsoft/FreeHand" target="_blank" rel="noopener">microsoft/FreeHand</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+4002</span><span class="stat-stars">★ 14.5k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:FreeHand 是微软开源的极简智能体框架（harness）：把「苦涩的教训」用到框架上——只给模型约 200 词的运行时说明、一个 bash 工具和对自身上下文的管理权，其余决策全部交给模型。</p><p><strong>哪里好</strong>:官方称对比 Codex、Claude Code、Gemini CLI 等六款框架（5 个基准、3 个模型家族），每个设置下得分最高、成本最低，并配有论文；但作者提醒它只适合前沿模型，弱模型用传统框架反而更好，目前仍是 Alpha 阶段。</p><p><strong>应用场景</strong>:用顶级模型跑任务时当「少即是多」的基线；研究框架设计与模型能力之间的关系；作为微软 AgentOpt 系列的一环做智能体优化实验。</p></div>
+  <div class="card-meta">
+    <span>Python</span>
+    <span>MIT</span>
+    <span>建于 2026-11-17</span>
+    <span class="sig-meta"><span class="badge badge-sig">🎯 命中 1 组</span><a class="badge badge-hn" href="https://news.ycombinator.com/item?id=50770612" target="_blank" rel="noopener" title="FreeHand">HN 449↑ · 205评</a></span>
+    <a class="gh-link src-link" href="https://github.com/microsoft/FreeHand" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">agent-harness</span><span class="topic">agentopt</span><span class="topic">ai-agents</span><span class="topic">cli</span><span class="topic">coding-agent</span><span class="topic">llm-agents</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#10</span>
+      <a href="https://github.com/patch-gg/pixelfx" target="_blank" rel="noopener">patch-gg/pixelfx</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+1686</span><span class="stat-stars">★ 14k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:pixelfx 是一套用代码写成的像素风特效库：244 个火焰、爆炸、魔法、天气、UI、拾取、小生物等特效与动画，每一个都是一小段代码，可在网页里直接播放、改色、镜像，也能导出精灵图给任意游戏引擎使用。</p><p><strong>哪里好</strong>:涉及角色的特效都经过「表演」设计——蓄力、出手、命中定格再恢复，12 个整招可把特效串成从起手到收势的完整动作；附带一个 Claude Code 技能，按「起草→渲染→观察→打磨」的流程生成新特效。</p><p><strong>应用场景</strong>:独立游戏与网页游戏缺现成特效时直接取用；让编程智能体按同一风格批量造特效；在 Patch 平台选个特效和调色盘，直接起一个浏览器小游戏。</p></div>
+  <div class="card-meta">
+    <span>JavaScript</span>
+    <span>MIT</span>
+    <span>建于 2026-10-30</span>
+    <span class="sig-meta"><span class="badge badge-sig">🎯 命中 1 组</span></span>
+    <a class="gh-link src-link" href="https://github.com/patch-gg/pixelfx" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">agent-skills</span><span class="topic">animation</span><span class="topic">canvas</span><span class="topic">claude-code-plugin</span><span class="topic">gamedev</span><span class="topic">pixel-art</span></div>
+</article></section><section class="meta-section"><h2 class="section-title">📈 追踪元数据</h2><ul>
+    <li>涨星榜:<strong>10</strong> 个 AI 项目(来自 GitHub Trending 今日榜)</li>
+    <li>崛起榜候选池:<strong>1609</strong> 个近60天新建 AI 项目(原始 3395)</li>
+    <li>关键词:<strong>62</strong> 组 · 失败 0 组</li>
+    <li>数据源:github-api(anonymous) · 生成于 2026-12-25 00:07</li>
+  </ul></section>
+  <p class="archive-link"><a href="archive.html">← 返回存档</a></p>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>每天 12:00 自动更新 · 数据源 GitHub Search API / GitHub Trending / Hacker News · <a href="https://github.com/mmlong818/ai-trending">源代码</a></p>
+    <p class="pv-line">📖 全站累计阅读 <span id="site-pv-display">12,000</span> 次</p>
+    <p class="muted">候选池:近 60 天新建的 AI 项目 · 按总星排序 = 崛起热度</p>
+  </div>
+  <span id="busuanzi_value_site_pv" style="display:none"></span>
+  <script>
+  (function(){
+    var BASE = 12000; // 阅读量基数:显示值 = 基数 + 真实计数
+    function fmt(n){ return Number(n).toLocaleString('zh-CN'); }
+    function upd(){
+      var pv = document.getElementById('busuanzi_value_site_pv');
+      var d1 = document.getElementById('site-pv-display');
+      var pvNum = parseInt(pv && pv.textContent, 10);
+      if (d1 && !isNaN(pvNum)) d1.textContent = fmt(BASE + pvNum);
+    }
+    var el = document.getElementById('busuanzi_value_site_pv');
+    if (el) new MutationObserver(upd).observe(el, {childList:true, characterData:true, subtree:true});
+    upd();
+  })();
+  </script>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>

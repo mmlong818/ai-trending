@@ -4,7 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>2026-11-13 AI 趋势日报 · AI 新项目崛起榜</title>
-<meta name="description" content="每天发现近 60 天新建、星数最高的 AI 项目">
+<meta name="description" content="Ebony-Vinyl/dsh-our-free-model 领跑(★71.5k)">
+<meta property="og:title" content="2026-11-13 AI 趋势日报 · AI 新项目崛起榜">
+<meta property="og:description" content="Ebony-Vinyl/dsh-our-free-model 领跑(★71.5k)">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mmlong818.github.io/ai-trending/report-2026-11-13.html">
+<meta property="og:site_name" content="AI 新项目崛起榜">
+<meta name="twitter:card" content="summary">
 <link rel="alternate" type="application/rss+xml" title="AI 新项目崛起榜" href="rss.xml">
 <style>
 :root{--bg:#fbfaf7;--surface:#ffffff;--border:#e8e5de;--ink:#1b1a17;--ink-2:#5c5951;--ink-3:#8f8b80;--accent:#b8451f;--accent-soft:#faf1ee;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,"Segoe UI","Noto Sans SC",sans-serif;--green:#2d7a4f;}
@@ -77,11 +83,11 @@ main{padding:16px 0 32px;}
 .table-wrap{overflow-x:auto;}
 table{width:100%;border-collapse:collapse;font-size:14px;}
 th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--border);}
-th{color:var(--ink-3);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px;}
-td.num{text-align:right;font-variant-numeric:tabular-nums;}
+th{color:var(--ink-3);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px;white-space:nowrap;}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
 .col-rank{color:var(--ink-3);width:32px;}
 td a{color:var(--accent);}
-.brief{color:var(--ink-2);font-size:13px;line-height:1.5;max-width:340px;}
+.brief{color:var(--ink-2);font-size:13px;line-height:1.5;min-width:230px;max-width:360px;}
 .meta-section ul{list-style:none;padding:0;font-size:14px;color:var(--ink-2);}
 .meta-section li{padding:4px 0;}
 .meta-section strong{color:var(--ink);}
@@ -113,7 +119,39 @@ td a{color:var(--accent);}
 .mini-stars{color:#c9a227;font-size:13px;font-variant-numeric:tabular-nums;}
 .mini-new{border-left:3px solid var(--accent);}
 .mini-brief{margin:-2px 0 8px 12px;color:var(--ink-3);font-size:12px;line-height:1.45;padding-left:28px;}
-@media(max-width:640px){.masthead-inner{flex-direction:column;align-items:flex-start;}.logo{font-size:22px;}.hero-title{font-size:23px;}.nav{flex-wrap:wrap;gap:14px;}.feed-date{min-width:78px;}.cal-cell{min-height:52px;font-size:11px;}td .feed-sub{display:none;}.brief{display:none;}th:nth-child(3){display:none;}.dual-section{flex-direction:column;}}
+.sig-cell{white-space:nowrap;}
+.sig{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;font-weight:600;white-space:nowrap;}
+.sig-hit{background:#fff7ed;color:#b8451f;border:1px solid #f0cdbb;}
+.sig-hn{background:#fff4e0;color:#c2601a;border:1px solid #f2d2a0;text-decoration:none;}
+a.sig-hn:hover{background:#ffe8c7;text-decoration:none;}
+.badge-sig{color:#b8451f;border-color:#f0cdbb;background:#fff7ed;}
+.badge-hn{color:#c2601a;border-color:#f2d2a0;background:#fff4e0;}
+.src-link{font-weight:600;}
+.tiny{color:var(--ink);font-size:13px;width:190px;min-width:160px;max-width:200px;}
+.sig-meta:empty{display:none;}
+.wk-gap{font-size:11px;color:var(--accent);border:1px solid #e8c9c0;border-radius:8px;padding:0 6px;margin-left:8px;font-family:var(--sans);}
+/* 双榜表格 9 列,720px 正文栏放不下:窄屏靠横向滚动,641px 以上让表格突破栏宽(两侧各留 20px,最宽 1200px 居中) */
+@media(min-width:641px){.table-wrap{width:min(1200px,100vw - 40px);margin-left:calc((100% - min(1200px,100vw - 40px))/2);}}
+.wk-day{margin-bottom:24px;}
+.wk-date{font-family:var(--serif);font-size:17px;margin:0 0 8px;}
+.wk-date a{color:var(--ink);}
+.wk-cols{display:flex;gap:20px;flex-wrap:wrap;}
+.wk-col{flex:1;min-width:260px;}
+.wk-col h4{margin:0 0 8px;font-size:14px;color:var(--ink-2);}
+.wk-list{list-style:none;margin:0;padding:0;}
+.wk-list li{display:flex;align-items:center;gap:10px;padding:7px 10px;border-bottom:1px solid var(--border);font-size:14px;}
+.wk-rank{color:var(--ink-3);min-width:16px;text-align:center;font-variant-numeric:tabular-nums;}
+.wk-list a{color:var(--ink);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.wk-list a:hover{color:var(--accent);}
+.wk-delta{color:var(--green);font-weight:600;font-variant-numeric:tabular-nums;}
+.wk-stars{color:#c9a227;font-variant-numeric:tabular-nums;}
+.wk-new{list-style:none;padding:0;}
+.wk-new li{display:flex;align-items:center;gap:14px;padding:8px 0;border-bottom:1px solid var(--border);font-size:14px;}
+.wk-new a{color:var(--ink);font-weight:600;min-width:260px;}
+.wk-new a:hover{color:var(--accent);}
+.wk-meta{color:var(--ink-3);font-size:13px;}
+.wk-best{background:var(--accent-soft);border:1px solid #e8c9c0;border-radius:8px;padding:10px 14px;font-size:14px;}
+@media(max-width:640px){.masthead-inner{flex-direction:column;align-items:flex-start;}.logo{font-size:22px;}.hero-title{font-size:23px;}.nav{flex-wrap:wrap;gap:14px;}.feed-date{min-width:78px;}.cal-cell{min-height:52px;font-size:11px;}td .feed-sub{display:none;}.brief,.col-brief,.tiny,.col-tiny{display:none;}th.col-brief,th.col-tiny{display:none;}.sig-cell{white-space:normal;}.wk-cols{flex-direction:column;}}
 </style>
 </head>
 <body>
@@ -123,54 +161,70 @@ td a{color:var(--accent);}
       <h1 class="logo">🔥 <a href="index.html">AI 新项目崛起榜</a></h1>
       <p class="tagline">每天发现近 60 天新建、星数最高的 AI 项目</p>
     </div>
-    <nav class="nav"><a class="nav-item " href="index.html">首页</a><a class="nav-item " href="archive.html">存档</a><a class="nav-item " href="https://github.com/mmlong818/ai-trending">源码</a></nav>
+    <nav class="nav"><a class="nav-item " href="index.html">首页</a><a class="nav-item " href="weekly.html">周报</a><a class="nav-item " href="companies.html">组织</a><a class="nav-item " href="archive.html">存档</a><a class="nav-item " href="https://github.com/mmlong818/ai-trending">源码</a></nav>
   </div>
 </header>
 <main class="wrap">
   <p class="breadcrumbs"><a href="index.html">首页</a> / <a href="archive.html">存档</a> / 2026-11-13</p>
   <h2 class="day-title">2026-11-13 AI 趋势日报</h2>
   <section><h2 class="section-title">🔥 今日涨星榜 <span class="count">GitHub Trending · 按今日新增星</span></h2>
-    <div class="table-wrap"><table><thead><tr><th>#</th><th>项目</th><th>简介</th><th>今日新增</th><th>总星数</th><th>语言</th><th>状态</th></tr></thead>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>项目</th><th class="col-tiny">速览</th><th class="col-brief">简介</th><th>今日新增</th><th>总星数</th><th class="col-sig">信号</th><th>语言</th><th>状态</th></tr></thead>
     <tbody><tr><td class="col-rank">1</td>
       <td><a href="https://github.com/meta/astryx" target="_blank" rel="noopener">meta/astryx</a></td>
+      <td class="tiny">Meta 开源的设计系统</td>
       <td class="brief">astryx 是 Meta 开源的设计系统:完全可定制且&quot;智能体就绪&quot;(agent ready)——为 AI 生成界面而设计的一整套组件与规范,发布即破 2 万星。</td>
       <td class="num">+1830</td>
       <td class="num">★ 26.7k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>TypeScript</td><td></td></tr><tr><td class="col-rank">2</td>
       <td><a href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener">addyosmani/agent-skills</a></td>
+      <td class="tiny">一套生产级工程技能包</td>
       <td class="brief">Agent Skills 是一套生产级工程技能包,专为 AI 编程代理设计。它把资深工程师的工作流、质量门禁、最佳实践编码成&quot;技能&quot;,让 AI Agent 在开发各阶段一致遵循。</td>
       <td class="num">+816</td>
       <td class="num">★ 116.8k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>JavaScript</td><td></td></tr><tr><td class="col-rank">3</td>
       <td><a href="https://github.com/GoogleChrome/modern-web-guidance-src" target="_blank" rel="noopener">GoogleChrome/modern-web-guidance-src</a></td>
+      <td class="tiny">Chrome 团队官方出品的智能体技能</td>
       <td class="brief">这是 Chrome 团队官方出品的智能体技能:把最新的 Web 最佳实践打包成技能包,让 Claude Code 等编程智能体写前端时不再用过时的 API 与老套路,始终跟进现代 Web 标准。</td>
       <td class="num">+739</td>
       <td class="num">★ 3.4k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>TypeScript</td><td>🆕</td></tr><tr><td class="col-rank">4</td>
       <td><a href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener">Alishahryar1/free-claude-code</a></td>
+      <td class="tiny">free-claude-code 让你免费使用 Claude…</td>
       <td class="brief">free-claude-code 让你免费使用 Claude Code、Codex、Pi、OpenCode——提供 13 亿+ 免费 token,终端/应用/IDE/手机全端可用。</td>
       <td class="num">+415</td>
       <td class="num">★ 69.4k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>Python</td><td>🆕</td></tr><tr><td class="col-rank">5</td>
       <td><a href="https://github.com/CopilotKit/OpenBot" target="_blank" rel="noopener">CopilotKit/OpenBot</a></td>
+      <td class="tiny">开源的&quot;AI 同事&quot;运行时</td>
       <td class="brief">OpenBot(CopilotKit 出品)是开源的&quot;AI 同事&quot;运行时:给每个智能体配备一台自己的&quot;电脑&quot;——独立的浏览器、文件系统与工具,所有操作事前审批、事后留痕,支持接入任意 AG-UI 协议的智能体。</td>
       <td class="num">+298</td>
       <td class="num">★ 11.7k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>TypeScript</td><td>🆕</td></tr><tr><td class="col-rank">6</td>
       <td><a href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener">ggml-org/llama.cpp</a></td>
+      <td class="tiny">本地大模型推理的奠基之作</td>
       <td class="brief">llama.cpp 是本地大模型推理的奠基之作:纯 C/C++ 实现的 LLM 推理引擎,13 万+ 星的开源传奇,几乎每一台能跑本地模型的电脑上都有它。</td>
       <td class="num">+176</td>
       <td class="num">★ 134.6k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>C++</td><td>🆕</td></tr><tr><td class="col-rank">7</td>
       <td><a href="https://github.com/QwenLM/qwen-code" target="_blank" rel="noopener">QwenLM/qwen-code</a></td>
+      <td class="tiny">阿里通义千问官方开源的终端编程智能体</td>
       <td class="brief">qwen-code 是阿里通义千问官方开源的终端编程智能体:活在命令行里的 AI 编程助手,可读写代码、执行命令、完成多步开发任务,3 万星。</td>
       <td class="num">+151</td>
       <td class="num">★ 29.9k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>TypeScript</td><td>🆕</td></tr><tr><td class="col-rank">8</td>
       <td><a href="https://github.com/ashhart/TensorFold" target="_blank" rel="noopener">ashhart/TensorFold</a></td>
+      <td class="tiny">一个跨平台 LLM 推理引擎</td>
       <td class="brief">TensorFold 是一个跨平台 LLM 推理引擎:同一套引擎覆盖 Metal(Apple)、CUDA(NVIDIA)与 Vulkan(AMD/通用 GPU)三大后端,让不同硬件都能高效跑本地模型。</td>
       <td class="num">+54</td>
       <td class="num">★ 2k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>Zig</td><td>🆕</td></tr></tbody></table></div></section><section><h2 class="section-title">🆕 涨星榜新进榜详解</h2><article class="card card-changed">
   <div class="card-head">
     <div class="card-title">
@@ -186,7 +240,8 @@ td a{color:var(--accent);}
     <span>TypeScript</span>
     <span>Apache-2.0</span>
     <span>建于 2026-01-27</span>
-    <a class="gh-link" href="https://github.com/GoogleChrome/modern-web-guidance-src" target="_blank" rel="noopener">GitHub ↗</a>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/GoogleChrome/modern-web-guidance-src" target="_blank" rel="noopener">来源:GitHub ↗</a>
   </div>
   
 </article><article class="card card-changed">
@@ -204,7 +259,8 @@ td a{color:var(--accent);}
     <span>Python</span>
     <span>NOASSERTION</span>
     <span>建于 2026-01-28</span>
-    <a class="gh-link" href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener">GitHub ↗</a>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener">来源:GitHub ↗</a>
   </div>
   
 </article><article class="card card-changed">
@@ -222,7 +278,8 @@ td a{color:var(--accent);}
     <span>TypeScript</span>
     <span>MIT</span>
     <span>建于 2026-08-17</span>
-    <a class="gh-link" href="https://github.com/CopilotKit/OpenBot" target="_blank" rel="noopener">GitHub ↗</a>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/CopilotKit/OpenBot" target="_blank" rel="noopener">来源:GitHub ↗</a>
   </div>
   <div class="topics"><span class="topic">ag-ui</span><span class="topic">agent-governance</span><span class="topic">ai-agents</span><span class="topic">browser-automation</span><span class="topic">copilotkit</span><span class="topic">generative-ui</span></div>
 </article><article class="card card-changed">
@@ -240,7 +297,8 @@ td a{color:var(--accent);}
     <span>C++</span>
     <span>MIT</span>
     <span>建于 2023-03-10</span>
-    <a class="gh-link" href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener">GitHub ↗</a>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener">来源:GitHub ↗</a>
   </div>
   <div class="topics"><span class="topic">ggml</span></div>
 </article><article class="card card-changed">
@@ -258,7 +316,8 @@ td a{color:var(--accent);}
     <span>TypeScript</span>
     <span>Apache-2.0</span>
     <span>建于 2025-06-26</span>
-    <a class="gh-link" href="https://github.com/QwenLM/qwen-code" target="_blank" rel="noopener">GitHub ↗</a>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/QwenLM/qwen-code" target="_blank" rel="noopener">来源:GitHub ↗</a>
   </div>
   <div class="topics"><span class="topic">agentic</span><span class="topic">ai</span><span class="topic">ai-agent</span><span class="topic">ai-coding</span><span class="topic">cli</span><span class="topic">coding-agent</span></div>
 </article><article class="card card-changed">
@@ -276,61 +335,82 @@ td a{color:var(--accent);}
     <span>Zig</span>
     <span>Apache-2.0</span>
     <span>建于 2026-06-19</span>
-    <a class="gh-link" href="https://github.com/ashhart/TensorFold" target="_blank" rel="noopener">GitHub ↗</a>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/ashhart/TensorFold" target="_blank" rel="noopener">来源:GitHub ↗</a>
   </div>
   <div class="topics"><span class="topic">ai</span><span class="topic">ai-tools</span><span class="topic">llm</span><span class="topic">llm-inference</span><span class="topic">llm-tools</span></div>
 </article></section><section><h2 class="section-title">🚀 新项目崛起榜 <span class="count">近60天新建 · 按总星</span></h2>
-    <div class="table-wrap"><table><thead><tr><th>#</th><th>项目</th><th>简介</th><th>总星数</th><th>日涨星</th><th>语言</th><th>状态</th></tr></thead>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>项目</th><th class="col-tiny">速览</th><th class="col-brief">简介</th><th>总星数</th><th>日涨星</th><th class="col-sig">信号</th><th>语言</th><th>状态</th></tr></thead>
     <tbody><tr><td class="col-rank">1</td>
       <td><a href="https://github.com/Ebony-Vinyl/dsh-our-free-model" target="_blank" rel="noopener">Ebony-Vinyl/dsh-our-free-model</a></td>
+      <td class="tiny">一个 DeepSeek Harness(dsh)免费模型插件</td>
       <td class="brief">dsh-our-free-model 是一个 DeepSeek Harness(dsh)免费模型插件:装上即可免登录、免注册、免 API Key 直接使用 DeepSeek V4.1 Flash、Kimi K3 等…</td>
       <td class="num">★ 71.5k</td>
       <td class="num">+1257</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>JavaScript</td><td></td></tr><tr><td class="col-rank">2</td>
       <td><a href="https://github.com/Gathin23/cleanyourtv" target="_blank" rel="noopener">Gathin23/cleanyourtv</a></td>
+      <td class="tiny">安卓/Google TV 的&quot;去广告瘦身&quot;工具</td>
       <td class="brief">CleanYourTV 是安卓/Google TV 的&quot;去广告瘦身&quot;工具:通过 Wi-Fi 即可清除电视预装垃圾应用,把满屏广告的首页换成类 Apple TV 的干净桌面,免 Root、免数据线、不卸载任何东西、一…</td>
       <td class="num">★ 57.1k</td>
       <td class="num">+473</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>Python</td><td></td></tr><tr><td class="col-rank">3</td>
       <td><a href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener">Niko1221/Strata</a></td>
+      <td class="tiny">一个开源本地大模型推理引擎</td>
       <td class="brief">Strata 是一个开源本地大模型推理引擎,让你在自己游戏 PC 上运行 1250 亿参数的 Qwen3.8-Flash-Next 模型。只要一张 12GB 以上显存的 NVIDIA 或 AMD 显卡,Window…</td>
       <td class="num">★ 43.6k</td>
       <td class="num">+331</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>C++</td><td></td></tr><tr><td class="col-rank">4</td>
       <td><a href="https://github.com/yetone/magpie" target="_blank" rel="noopener">yetone/magpie</a></td>
+      <td class="tiny">一个常驻菜单栏的本地 AI 网关</td>
       <td class="brief">magpie 是一个常驻菜单栏的本地 AI 网关:让任意编程智能体用上任意大模型——Claude Code 跑 Kimi、Codex 跑 DeepSeek、Gemini CLI 跑 GLM,一个本地网关统一供给,菜…</td>
       <td class="num">★ 35.6k</td>
       <td class="num">+688</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>Go</td><td></td></tr><tr><td class="col-rank">5</td>
       <td><a href="https://github.com/wheresryan22/anatomy" target="_blank" rel="noopener">wheresryan22/anatomy</a></td>
+      <td class="tiny">一个智能体技能</td>
       <td class="brief">Anatomy 是一个智能体技能:让 AI 用&quot;把想法造成一台真实可动的机器&quot;的方式来解释概念——生成细节丰富、可交互的等距视角插图,输出精致 SVG,还可叠加 WebGL 着色器与 3D 效果。</td>
       <td class="num">★ 27k</td>
       <td class="num">+190</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>JavaScript</td><td></td></tr><tr><td class="col-rank">6</td>
       <td><a href="https://github.com/deepseek-ai/DeepInfer" target="_blank" rel="noopener">deepseek-ai/DeepInfer</a></td>
+      <td class="tiny">DeepSeek 官方开源的高性能大规模推理框架——正是支撑…</td>
       <td class="brief">DeepInfer 是 DeepSeek 官方开源的高性能大规模推理框架——正是支撑 DeepSeek 生产服务的同款引擎,首发支持 DeepSeek-V4.1-Flash,提供规模化服务所需的核心离线推理能力。</td>
       <td class="num">★ 25.9k</td>
       <td class="num">+42</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>Python</td><td></td></tr><tr><td class="col-rank">7</td>
       <td><a href="https://github.com/browser-use/jev-ultrafast" target="_blank" rel="noopener">browser-use/jev-ultrafast</a></td>
+      <td class="tiny">jev-ultrafast 来自 browser-use 团队…</td>
       <td class="brief">jev-ultrafast 来自 browser-use 团队(video-use 同门):“最快最便宜的网页 Agent”—— ultrafast 系列的超高速浏览器自动化引擎,Browser Use Cloud…</td>
       <td class="num">★ 24.5k</td>
       <td class="num">+39</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>Python</td><td></td></tr><tr><td class="col-rank">8</td>
       <td><a href="https://github.com/deepseek-ai/dsh-superagent-prototype" target="_blank" rel="noopener">deepseek-ai/dsh-superagent-prototype</a></td>
+      <td class="tiny">DeepSeek 团队开源的&quot;超级智能体&quot;研究原型</td>
       <td class="brief">dsh-superagent 是 DeepSeek 团队开源的&quot;超级智能体&quot;研究原型,配套论文《Exploring Super-agent Design: Towards a More Autonomous Age…</td>
       <td class="num">★ 22.8k</td>
       <td class="num">+250</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>TypeScript</td><td></td></tr><tr><td class="col-rank">9</td>
       <td><a href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank" rel="noopener">ccch1mneyyy/dsh-Go</a></td>
+      <td class="tiny">DeepSeek Harness 的 Android 客户端</td>
       <td class="brief">dsh-go 是 DeepSeek Harness 的 Android 客户端:把 DSH 装进口袋——手机本机直接运行智能体,也能远程遥控电脑上的 DSH,中文优先,AGPL-3.0 开源,Android 8+…</td>
       <td class="num">★ 21k</td>
       <td class="num">+1055</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>Dart</td><td></td></tr><tr><td class="col-rank">10</td>
       <td><a href="https://github.com/lemomo-ai/lemo-opuscar" target="_blank" rel="noopener">lemomo-ai/lemo-opuscar</a></td>
+      <td class="tiny">一套&quot;用代码做电影&quot;的风格工具箱</td>
       <td class="brief">Lemo-Opuscar 是一套&quot;用代码做电影&quot;的风格工具箱:内置 66 种现成影片风格,每种都配一支完全由 Claude Opus 5.5 用代码生成的示范短片,不依赖任何视频生成模型,也支持从零自创风格。</td>
       <td class="num">★ 15.3k</td>
       <td class="num">+390</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
       <td>JavaScript</td><td></td></tr></tbody></table></div></section><section class="meta-section"><h2 class="section-title">📈 追踪元数据</h2><ul>
     <li>涨星榜:<strong>8</strong> 个 AI 项目(来自 GitHub Trending 今日榜)</li>
     <li>崛起榜候选池:<strong>1634</strong> 个近60天新建 AI 项目(原始 2753)</li>
@@ -341,7 +421,7 @@ td a{color:var(--accent);}
 </main>
 <footer class="foot">
   <div class="wrap">
-    <p>每天 12:00 自动更新 · 数据源 GitHub Search API · <a href="https://github.com/mmlong818/ai-trending">源代码</a></p>
+    <p>每天 12:00 自动更新 · 数据源 GitHub Search API / GitHub Trending / Hacker News · <a href="https://github.com/mmlong818/ai-trending">源代码</a></p>
     <p class="pv-line">📖 全站累计阅读 <span id="site-pv-display">12,000</span> 次</p>
     <p class="muted">候选池:近 60 天新建的 AI 项目 · 按总星排序 = 崛起热度</p>
   </div>

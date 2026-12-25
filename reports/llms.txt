@@ -1,0 +1,17 @@
+# AI 新项目崛起榜 (ai-trending)
+
+> 每天自动追踪 GitHub 上崛起的 AI 项目:【涨星榜】GitHub Trending 当日 AI 项目(按今日新增星)+【崛起榜】近 60 天新建 AI 项目(按总星)。每个项目配中文解读(是什么/哪里好/应用场景)。
+
+## 页面
+- 首页(最新一期完整双榜): https://mmlong818.github.io/ai-trending/
+- 周报(近 7 期聚合): https://mmlong818.github.io/ai-trending/weekly.html
+- 组织榜单(按 GitHub 组织聚合): https://mmlong818.github.io/ai-trending/companies.html
+- 历史存档(月历 + 搜索): https://mmlong818.github.io/ai-trending/archive.html
+- RSS: https://mmlong818.github.io/ai-trending/rss.xml
+- 最新一期: https://mmlong818.github.io/ai-trending/report-2026-12-25.html
+
+## 数据说明
+- 数据源:GitHub Search API(62 组关键词,近 60 天新建)+ GitHub Trending + Hacker News(社区热度)
+- "信号"列:🎯 命中 N 组 = 该项目被多少组关键词同时命中(多来源佐证强度);HN = Hacker News 最高分讨论帖
+- 更新频率:每天 12:00(UTC+8)自动更新
+- 源代码: https://github.com/mmlong818/ai-trending
