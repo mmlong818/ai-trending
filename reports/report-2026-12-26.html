@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026-12-26 AI 趋势日报 · AI 新项目崛起榜</title>
+<meta name="description" content="walidboulanouar/freefall 领跑(★44k)">
+<meta property="og:title" content="2026-12-26 AI 趋势日报 · AI 新项目崛起榜">
+<meta property="og:description" content="walidboulanouar/freefall 领跑(★44k)">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mmlong818.github.io/ai-trending/report-2026-12-26.html">
+<meta property="og:site_name" content="AI 新项目崛起榜">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" type="application/rss+xml" title="AI 新项目崛起榜" href="rss.xml">
+<style>
+:root{--bg:#fbfaf7;--surface:#ffffff;--border:#e8e5de;--ink:#1b1a17;--ink-2:#5c5951;--ink-3:#8f8b80;--accent:#b8451f;--accent-soft:#faf1ee;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,"Segoe UI","Noto Sans SC",sans-serif;--green:#2d7a4f;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;}
+a{color:var(--accent);text-decoration:none;}
+a:hover{text-decoration:underline;}
+.muted{color:var(--ink-3);font-size:14px;}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px;}
+.masthead{border-bottom:3px double var(--border);padding:24px 0 16px;margin-bottom:8px;}
+.masthead-inner{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;}
+.logo{margin:0;font-family:var(--serif);font-size:26px;font-weight:normal;}
+.logo a{color:var(--ink);}
+.tagline{margin:4px 0 0;color:var(--ink-2);font-size:13px;}
+.nav{display:flex;gap:18px;font-size:14px;}
+.nav-item{color:var(--ink-2);}
+.nav-item.active{color:var(--accent);font-weight:600;}
+.foot{border-top:3px double var(--border);margin-top:48px;padding:20px 0;font-size:13px;color:var(--ink-3);text-align:center;}
+.foot a{color:var(--ink-2);}
+.pv-line{color:var(--ink-2);font-size:13px;font-variant-numeric:tabular-nums;}
+.pv-line span{color:var(--accent);font-weight:600;}
+main{padding:16px 0 32px;}
+.hero{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:28px 28px 24px;margin:8px 0 28px;}
+.hero-date{margin:0;color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums;}
+.hero-title{font-family:var(--serif);font-size:28px;font-weight:normal;margin:8px 0 6px;line-height:1.3;}
+.hero-title a{color:var(--ink);}
+.hero-sub{margin:0 0 14px;color:var(--ink-2);font-size:15px;}
+.hero-cta{display:inline-block;background:var(--accent);color:#fff;padding:8px 18px;border-radius:6px;font-size:14px;}
+.hero-cta:hover{background:#9c3a19;text-decoration:none;}
+.section-title{font-family:var(--serif);font-size:20px;font-weight:normal;border-bottom:1px solid var(--border);padding-bottom:8px;margin:32px 0 16px;}
+.section-title .count{color:var(--ink-3);font-size:14px;font-family:var(--sans);}
+.page-title{font-family:var(--serif);font-size:26px;font-weight:normal;margin:8px 0 20px;}
+.day-title{font-family:var(--serif);font-size:24px;font-weight:normal;margin:8px 0 16px;}
+.breadcrumbs{font-size:13px;color:var(--ink-3);margin:4px 0 8px;}
+.banner{background:var(--accent-soft);border:1px solid #e8c9c0;border-radius:8px;padding:12px 16px;margin:12px 0 20px;font-size:14px;}
+.feed{display:flex;flex-direction:column;gap:0;}
+.feed-card{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--border);}
+.feed-date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums;min-width:90px;padding-top:2px;}
+.feed-title{color:var(--ink);font-weight:600;}
+.feed-title:hover{color:var(--accent);}
+.feed-sub{margin:2px 0 0;color:var(--ink-3);font-size:13px;}
+.archive-link{margin:28px 0;text-align:center;}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:14px;}
+.card-changed{border-left:4px solid var(--accent);}
+.card-watched{border-left:4px solid #c9a227;}
+.card-error{border-left:4px solid #c0392b;}
+.card-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+.card-title{font-size:16px;font-weight:600;}
+.card-title a{color:var(--ink);}
+.card-title a:hover{color:var(--accent);}
+.card-title .rank{color:var(--ink-3);margin-right:6px;}
+.card-stats{display:flex;gap:14px;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.stat-delta{color:var(--green);font-weight:600;}
+.stat-stars{color:#c9a227;}
+.desc{color:var(--ink-2);margin:8px 0 0;font-size:14px;}
+.intro{margin:12px 0 8px;padding:12px 14px;background:var(--bg);border-radius:8px;font-size:14.5px;}
+.intro p{margin:0 0 8px;}
+.intro p:last-child{margin-bottom:0;}
+.intro strong{color:var(--accent);}
+.card-meta{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--ink-3);margin-top:10px;}
+.gh-link{margin-left:auto;color:var(--accent);}
+.topics{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;}
+.topic{font-size:11px;padding:2px 8px;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--ink-3);}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;background:var(--bg);border:1px solid var(--border);margin-left:6px;font-weight:normal;vertical-align:middle;}
+.badge-new{color:var(--accent);border-color:var(--accent);}
+.badge-base{color:var(--ink-3);border-color:var(--ink-3);}
+.badge-hot{color:#c0392b;border-color:#c0392b;}
+.badge-rank{color:var(--green);border-color:var(--green);}
+.badge-err{color:#c0392b;border-color:#c0392b;}
+.table-wrap{overflow-x:auto;}
+table{width:100%;border-collapse:collapse;font-size:14px;}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--border);}
+th{color:var(--ink-3);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px;white-space:nowrap;}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.col-rank{color:var(--ink-3);width:32px;}
+td a{color:var(--accent);}
+.brief{color:var(--ink-2);font-size:13px;line-height:1.5;min-width:230px;max-width:360px;}
+.meta-section ul{list-style:none;padding:0;font-size:14px;color:var(--ink-2);}
+.meta-section li{padding:4px 0;}
+.meta-section strong{color:var(--ink);}
+.search-box{margin:0 0 28px;}
+.search-box input{width:100%;padding:10px 14px;border:1px solid var(--border);border-radius:8px;font-size:15px;background:var(--surface);color:var(--ink);font-family:var(--sans);}
+.search-box input:focus{outline:none;border-color:var(--accent);}
+.search-results{margin-top:8px;}
+.search-hit{display:block;padding:8px 12px;border-bottom:1px solid var(--border);font-size:14px;}
+.search-hit:hover{background:var(--accent-soft);text-decoration:none;}
+.cal-month{margin-bottom:36px;}
+.cal-title{font-family:var(--serif);font-size:18px;font-weight:normal;margin:0 0 12px;}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;}
+.cal-dow{text-align:center;font-size:12px;color:var(--ink-3);padding:4px 0;font-weight:600;}
+.cal-cell{min-height:64px;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:6px;display:flex;flex-direction:column;justify-content:space-between;font-size:13px;}
+.cal-cell.empty{background:transparent;border:1px dashed var(--border);opacity:.4;}
+.cal-cell.has-report{color:var(--ink);}
+.cal-cell.has-report:hover{border-color:var(--accent);text-decoration:none;background:var(--accent-soft);}
+.cal-day{font-variant-numeric:tabular-nums;color:var(--ink-2);}
+.cal-count{font-size:11px;color:var(--accent);}
+.dual-section{display:flex;gap:28px;margin:8px 0 28px;}
+.dual-col{flex:1;min-width:0;}
+.dual-desc{color:var(--ink-3);font-size:13px;margin:0 0 12px;}
+.mini-list{display:flex;flex-direction:column;gap:0;}
+.mini-card{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;margin-bottom:6px;color:var(--ink);background:var(--surface);}
+.mini-card:hover{border-color:var(--accent);background:var(--accent-soft);text-decoration:none;}
+.mini-rank{color:var(--ink-3);font-size:15px;font-weight:600;min-width:18px;text-align:center;font-variant-numeric:tabular-nums;}
+.mini-name{flex:1;font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.mini-delta{color:var(--green);font-weight:600;font-size:14px;font-variant-numeric:tabular-nums;}
+.mini-stars{color:#c9a227;font-size:13px;font-variant-numeric:tabular-nums;}
+.mini-new{border-left:3px solid var(--accent);}
+.mini-brief{margin:-2px 0 8px 12px;color:var(--ink-3);font-size:12px;line-height:1.45;padding-left:28px;}
+.sig-cell{white-space:nowrap;}
+.sig{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;font-weight:600;white-space:nowrap;}
+.sig-hit{background:#fff7ed;color:#b8451f;border:1px solid #f0cdbb;}
+.sig-hn{background:#fff4e0;color:#c2601a;border:1px solid #f2d2a0;text-decoration:none;}
+a.sig-hn:hover{background:#ffe8c7;text-decoration:none;}
+.badge-sig{color:#b8451f;border-color:#f0cdbb;background:#fff7ed;}
+.badge-hn{color:#c2601a;border-color:#f2d2a0;background:#fff4e0;}
+.src-link{font-weight:600;}
+.tiny{color:var(--ink);font-size:13px;width:190px;min-width:160px;max-width:200px;}
+.sig-meta:empty{display:none;}
+.wk-gap{font-size:11px;color:var(--accent);border:1px solid #e8c9c0;border-radius:8px;padding:0 6px;margin-left:8px;font-family:var(--sans);}
+/* 双榜表格 9 列,720px 正文栏放不下:窄屏靠横向滚动,641px 以上让表格突破栏宽(两侧各留 20px,最宽 1200px 居中) */
+@media(min-width:641px){.table-wrap{width:min(1200px,100vw - 40px);margin-left:calc((100% - min(1200px,100vw - 40px))/2);}}
+.wk-day{margin-bottom:24px;}
+.wk-date{font-family:var(--serif);font-size:17px;margin:0 0 8px;}
+.wk-date a{color:var(--ink);}
+.wk-cols{display:flex;gap:20px;flex-wrap:wrap;}
+.wk-col{flex:1;min-width:260px;}
+.wk-col h4{margin:0 0 8px;font-size:14px;color:var(--ink-2);}
+.wk-list{list-style:none;margin:0;padding:0;}
+.wk-list li{display:flex;align-items:center;gap:10px;padding:7px 10px;border-bottom:1px solid var(--border);font-size:14px;}
+.wk-rank{color:var(--ink-3);min-width:16px;text-align:center;font-variant-numeric:tabular-nums;}
+.wk-list a{color:var(--ink);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.wk-list a:hover{color:var(--accent);}
+.wk-delta{color:var(--green);font-weight:600;font-variant-numeric:tabular-nums;}
+.wk-stars{color:#c9a227;font-variant-numeric:tabular-nums;}
+.wk-new{list-style:none;padding:0;}
+.wk-new li{display:flex;align-items:center;gap:14px;padding:8px 0;border-bottom:1px solid var(--border);font-size:14px;}
+.wk-new a{color:var(--ink);font-weight:600;min-width:260px;}
+.wk-new a:hover{color:var(--accent);}
+.wk-meta{color:var(--ink-3);font-size:13px;}
+.wk-best{background:var(--accent-soft);border:1px solid #e8c9c0;border-radius:8px;padding:10px 14px;font-size:14px;}
+@media(max-width:640px){.masthead-inner{flex-direction:column;align-items:flex-start;}.logo{font-size:22px;}.hero-title{font-size:23px;}.nav{flex-wrap:wrap;gap:14px;}.feed-date{min-width:78px;}.cal-cell{min-height:52px;font-size:11px;}td .feed-sub{display:none;}.brief,.col-brief,.tiny,.col-tiny{display:none;}th.col-brief,th.col-tiny{display:none;}.sig-cell{white-space:normal;}.wk-cols{flex-direction:column;}}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <div class="brand">
+      <h1 class="logo">🔥 <a href="index.html">AI 新项目崛起榜</a></h1>
+      <p class="tagline">每天发现近 60 天新建、星数最高的 AI 项目</p>
+    </div>
+    <nav class="nav"><a class="nav-item " href="index.html">首页</a><a class="nav-item " href="weekly.html">周报</a><a class="nav-item " href="companies.html">组织</a><a class="nav-item " href="archive.html">存档</a><a class="nav-item " href="https://github.com/mmlong818/ai-trending">源码</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="breadcrumbs"><a href="index.html">首页</a> / <a href="archive.html">存档</a> / 2026-12-26</p>
+  <h2 class="day-title">2026-12-26 AI 趋势日报</h2>
+  <section><h2 class="section-title">🔥 今日涨星榜 <span class="count">GitHub Trending · 按今日新增星</span></h2>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>项目</th><th class="col-tiny">速览</th><th class="col-brief">简介</th><th>今日新增</th><th>总星数</th><th class="col-sig">信号</th><th>语言</th><th>状态</th></tr></thead>
+    <tbody><tr><td class="col-rank">1</td>
+      <td><a href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank" rel="noopener">ccch1mneyyy/dsh-Go</a></td>
+      <td class="tiny">DeepSeek Harness 的免费社区客户端（非官方）</td>
+      <td class="brief">DSH Go（dsh-Go）是 DeepSeek Harness 的免费社区客户端（非官方），覆盖 Android、iOS、HarmonyOS、Windows、macOS、Linux 六端：既能在设备本机运行 DS…</td>
+      <td class="num">+2375</td>
+      <td class="num">★ 78.9k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>Dart</td><td></td></tr><tr><td class="col-rank">2</td>
+      <td><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener">kalil0321/reverse-api-engineer</a></td>
+      <td class="tiny">把任意网站「逆向」成类型化 API 客户端的工具</td>
+      <td class="brief">reverse-api-engineer 是把任意网站「逆向」成类型化 API 客户端的工具：给它一个网址和目标，浏览器由你或 AI 智能体操作访问，抓下网络请求存成 HAR，再让模型读懂流量、写出可直接运行的客户…</td>
+      <td class="num">+1504</td>
+      <td class="num">★ 12.1k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">3</td>
+      <td><a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener">pingdotgg/t3code</a></td>
+      <td class="tiny">开源的「编程智能体控制平面」</td>
+      <td class="brief">T3 Code 是开源的「编程智能体控制平面」：智能体跑在你自己的机器上，它提供一个统一而流畅的界面——在工位上开一个线程，换个地方用手机批准下一步，用的就是你自己的订阅。</td>
+      <td class="num">+1281</td>
+      <td class="num">★ 112.7k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>TypeScript</td><td></td></tr><tr><td class="col-rank">4</td>
+      <td><a href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener">google-gemini/demolab</a></td>
+      <td class="tiny">Gemini 团队公开的一套智能体技能库</td>
+      <td class="brief">DemoLab 是 Gemini 团队公开的一套智能体技能库：收录他们为设计和搭建出挑的应用、网页界面与交互 Demo 而打造并测试过的创意、前端与实验性技能，可用来复现 Gemini 模型的演示。</td>
+      <td class="num">+870</td>
+      <td class="num">★ 10.5k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>JavaScript</td><td></td></tr><tr><td class="col-rank">5</td>
+      <td><a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener">alibaba/open-code-review</a></td>
+      <td class="tiny">阿里开源的 AI 代码评审命令行工具</td>
+      <td class="brief">Open Code Review 是阿里开源的 AI 代码评审命令行工具：前身是阿里内部近两年服务数万名开发者的官方评审助手，读取 Git diff，交给带工具调用能力的智能体，产出逐行定位的结构化评审意见。</td>
+      <td class="num">+469</td>
+      <td class="num">★ 61.5k</td>
+      <td class="sig-cell"><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=48406358" target="_blank" rel="noopener" title="Open Code Review – An AI-powered code review CLI tool">HN 284</a></td>
+      <td>Go</td><td></td></tr><tr><td class="col-rank">6</td>
+      <td><a href="https://github.com/BerriAI/litellm" target="_blank" rel="noopener">BerriAI/litellm</a></td>
+      <td class="tiny">开源 AI 网关</td>
+      <td class="brief">LiteLLM 是开源 AI 网关：用统一的 OpenAI 格式调用 100 多家大模型 API，Rust 内核加 Python SDK，既可当库用，也可作为团队统一的网关服务部署。</td>
+      <td class="num">+271</td>
+      <td class="num">★ 66.2k</td>
+      <td class="sig-cell"><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=36887711" target="_blank" rel="noopener" title="Show HN: Litellm – Simple library to standardize OpenAI, Cohere, Azure LLM I/O">HN 62</a></td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">7</td>
+      <td><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener">0x0funky/agent-sprite-forge</a></td>
+      <td class="tiny">把一句话需求变成 2D 游戏美术的智能体技能</td>
+      <td class="brief">Agent Sprite Forge 是把一句话需求变成 2D 游戏美术的智能体技能：角色、动作、地图，v1.0 起还能生成可在浏览器里直接玩的完整小游戏；支持 Claude Code、Codex、Grok 和 A…</td>
+      <td class="num">+142</td>
+      <td class="num">★ 7.6k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">8</td>
+      <td><a href="https://github.com/mlflow/mlflow" target="_blank" rel="noopener">mlflow/mlflow</a></td>
+      <td class="tiny">开源的 AI 工程平台</td>
+      <td class="brief">MLflow 是开源的 AI 工程平台：面向智能体、LLM 和传统 ML 模型，用来对生产级 AI 应用做调试、评估、监控与优化，同时管控成本以及对模型和数据的访问权限。</td>
+      <td class="num">+69</td>
+      <td class="num">★ 30.5k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>Python</td><td></td></tr></tbody></table></div></section><section><h2 class="section-title">🚀 新项目崛起榜 <span class="count">近60天新建 · 按总星</span></h2>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>项目</th><th class="col-tiny">速览</th><th class="col-brief">简介</th><th>总星数</th><th>日涨星</th><th class="col-sig">信号</th><th>语言</th><th>状态</th></tr></thead>
+    <tbody><tr><td class="col-rank">1</td>
+      <td><a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">walidboulanouar/freefall</a></td>
+      <td class="tiny">开源的「语音 + 屏幕」桌面智能体</td>
+      <td class="brief">freefall 是开源的「语音 + 屏幕」桌面智能体：自称 OpenAI Skydive 的头号开源替代，口号是「你说，它来点」——边听你说话边把屏幕画面和语音流式送给模型，话没说完就已开始动手。</td>
+      <td class="num">★ 44k</td>
+      <td class="num">+553</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 5 组关键词同时命中">🎯 5 组</span></td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">2</td>
+      <td><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a></td>
+      <td class="tiny">一个约 1.7MB 的纯 Rust 无头 3D 多面体建模引擎</td>
+      <td class="brief">Sculta 是一个约 1.7MB 的纯 Rust 无头 3D 多面体建模引擎,专为 AI 智能体打造,定位是&quot;无头 Blender 的独立替代品&quot;:提供 B-rep 建模、CLI、WASM 与 MCP 服务器。</td>
+      <td class="num">★ 38.9k</td>
+      <td class="num">+826</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 2 组关键词同时命中">🎯 2 组</span></td>
+      <td>Rust</td><td></td></tr><tr><td class="col-rank">3</td>
+      <td><a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">heydamir/unslop</a></td>
+      <td class="tiny">一个&quot;去 AI 味&quot;的 Claude 技能…</td>
+      <td class="brief">unslop 是一个&quot;去 AI 味&quot;的 Claude 技能(支持 Claude Code、Codex、Google Antigravity):把一眼 AI 生成的界面改造成有自己性格的设计——先找出紫渐变、发光、e…</td>
+      <td class="num">★ 33.9k</td>
+      <td class="num">+190</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 2 组关键词同时命中">🎯 2 组</span></td>
+      <td>JavaScript</td><td></td></tr><tr><td class="col-rank">4</td>
+      <td><a href="https://github.com/deepseek-ai/dsh-superagent-prototype" target="_blank" rel="noopener">deepseek-ai/dsh-superagent-prototype</a></td>
+      <td class="tiny">DeepSeek 团队开源的&quot;超级智能体&quot;研究原型</td>
+      <td class="brief">dsh-superagent 是 DeepSeek 团队开源的&quot;超级智能体&quot;研究原型,配套论文《Exploring Super-agent Design: Towards a More Autonomous Age…</td>
+      <td class="num">★ 25.8k</td>
+      <td class="num">+16</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 2 组关键词同时命中">🎯 2 组</span><br><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=50316116" target="_blank" rel="noopener" title="DeepSeek open-sources dsh-superagent, a coding agent largely built by agents">HN 11</a></td>
+      <td>TypeScript</td><td></td></tr><tr><td class="col-rank">5</td>
+      <td><a href="https://github.com/the-shop/mitnc" target="_blank" rel="noopener">the-shop/mitnc</a></td>
+      <td class="tiny">一份针对 AI 实验室的行为型开源许可证…</td>
+      <td class="brief">mitnc 是一份针对 AI 实验室的行为型开源许可证（MITNC-1.1，「MIT + No Capture」）：对其他所有人保留 MIT 式的宽松授权——可用、可改、可分发甚至可售卖，只把「被排除方」拒之门外。</td>
+      <td class="num">★ 24.9k</td>
+      <td class="num">+301</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 1 组关键词同时命中">🎯 1 组</span><br><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=50966598" target="_blank" rel="noopener" title="MIT + NO CLAUDE License (MITNC-1.0)">HN 2163</a></td>
+      <td></td><td></td></tr><tr><td class="col-rank">6</td>
+      <td><a href="https://github.com/JuneYaooo/rea-video" target="_blank" rel="noopener">JuneYaooo/rea-video</a></td>
+      <td class="tiny">一个视频逆向分析技能</td>
+      <td class="brief">rea-video 是一个视频逆向分析技能:对任何视频逐镜头拆解——判断每个镜头是实拍、AI 生成还是代码做的,并告诉你怎么复刻;拆解结果按开放的 VIDEO.md 格式输出,中文作者出品。</td>
+      <td class="num">★ 21.9k</td>
+      <td class="num">+143</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 3 组关键词同时命中">🎯 3 组</span></td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">7</td>
+      <td><a href="https://github.com/janestreet/agent_skills" target="_blank" rel="noopener">janestreet/agent_skills</a></td>
+      <td class="tiny">传奇量化巨头 Jane Street 开源的智能体技能合集</td>
+      <td class="brief">agent_skills 是传奇量化巨头 Jane Street 开源的智能体技能合集:每个技能一个 SKILL.md 目录,首发 socratic-tutor——把任意 LLM 变成严格的苏格拉底式私人导师。</td>
+      <td class="num">★ 21.7k</td>
+      <td class="num">+45</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 1 组关键词同时命中">🎯 1 组</span></td>
+      <td></td><td></td></tr><tr><td class="col-rank">8</td>
+      <td><a href="https://github.com/ersinkoc/phonebox" target="_blank" rel="noopener">ersinkoc/phonebox</a></td>
+      <td class="tiny">把闲置安卓手机变成电脑桌面小屏的工具</td>
+      <td class="brief">PhoneBox 是把闲置安卓手机变成电脑桌面小屏的工具：手机端是全屏 Android 应用，电脑端是一个小型代理程序，用来显示电脑状态、AI 编程额度与会话、音乐和触控按钮，支持 Windows、Linux 和…</td>
+      <td class="num">★ 19.9k</td>
+      <td class="num">+134</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 2 组关键词同时命中">🎯 2 组</span></td>
+      <td>JavaScript</td><td></td></tr><tr><td class="col-rank">9</td>
+      <td><a href="https://github.com/microsoft/FreeHand" target="_blank" rel="noopener">microsoft/FreeHand</a></td>
+      <td class="tiny">微软开源的极简智能体框架（harness）</td>
+      <td class="brief">FreeHand 是微软开源的极简智能体框架（harness）：把「苦涩的教训」用到框架上——只给模型约 200 词的运行时说明、一个 bash 工具和对自身上下文的管理权，其余决策全部交给模型。</td>
+      <td class="num">★ 14.7k</td>
+      <td class="num">+111</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 1 组关键词同时命中">🎯 1 组</span><br><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=50770612" target="_blank" rel="noopener" title="FreeHand">HN 449</a></td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">10</td>
+      <td><a href="https://github.com/patch-gg/pixelfx" target="_blank" rel="noopener">patch-gg/pixelfx</a></td>
+      <td class="tiny">一套用代码写成的像素风特效库</td>
+      <td class="brief">pixelfx 是一套用代码写成的像素风特效库：244 个火焰、爆炸、魔法、天气、UI、拾取、小生物等特效与动画，每一个都是一小段代码，可在网页里直接播放、改色、镜像，也能导出精灵图给任意游戏引擎使用。</td>
+      <td class="num">★ 14.2k</td>
+      <td class="num">+81</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 1 组关键词同时命中">🎯 1 组</span></td>
+      <td>JavaScript</td><td></td></tr></tbody></table></div></section><section class="meta-section"><h2 class="section-title">📈 追踪元数据</h2><ul>
+    <li>涨星榜:<strong>8</strong> 个 AI 项目(来自 GitHub Trending 今日榜)</li>
+    <li>崛起榜候选池:<strong>1596</strong> 个近60天新建 AI 项目(原始 3368)</li>
+    <li>关键词:<strong>62</strong> 组 · 失败 0 组</li>
+    <li>数据源:github-api(anonymous) · 生成于 2026-12-26 10:33</li>
+  </ul></section>
+  <p class="archive-link"><a href="archive.html">← 返回存档</a></p>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>每天 12:00 自动更新 · 数据源 GitHub Search API / GitHub Trending / Hacker News · <a href="https://github.com/mmlong818/ai-trending">源代码</a></p>
+    <p class="pv-line">📖 全站累计阅读 <span id="site-pv-display">12,000</span> 次</p>
+    <p class="muted">候选池:近 60 天新建的 AI 项目 · 按总星排序 = 崛起热度</p>
+  </div>
+  <span id="busuanzi_value_site_pv" style="display:none"></span>
+  <script>
+  (function(){
+    var BASE = 12000; // 阅读量基数:显示值 = 基数 + 真实计数
+    function fmt(n){ return Number(n).toLocaleString('zh-CN'); }
+    function upd(){
+      var pv = document.getElementById('busuanzi_value_site_pv');
+      var d1 = document.getElementById('site-pv-display');
+      var pvNum = parseInt(pv && pv.textContent, 10);
+      if (d1 && !isNaN(pvNum)) d1.textContent = fmt(BASE + pvNum);
+    }
+    var el = document.getElementById('busuanzi_value_site_pv');
+    if (el) new MutationObserver(upd).observe(el, {childList:true, characterData:true, subtree:true});
+    upd();
+  })();
+  </script>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>
