@@ -8,7 +8,7 @@
 - 组织榜单(按 GitHub 组织聚合): https://mmlong818.github.io/ai-trending/companies.html
 - 历史存档(月历 + 搜索): https://mmlong818.github.io/ai-trending/archive.html
 - RSS: https://mmlong818.github.io/ai-trending/rss.xml
-- 最新一期: https://mmlong818.github.io/ai-trending/report-2026-12-26.html
+- 最新一期: https://mmlong818.github.io/ai-trending/report-2026-12-27.html
 
 ## 数据说明
 - 数据源:GitHub Search API(62 组关键词,近 60 天新建)+ GitHub Trending + Hacker News(社区热度)
