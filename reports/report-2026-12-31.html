@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026-12-31 AI 趋势日报 · AI 新项目崛起榜</title>
+<meta name="description" content="walidboulanouar/freefall 领跑(★47.8k) · 1 个新进榜">
+<meta property="og:title" content="2026-12-31 AI 趋势日报 · AI 新项目崛起榜">
+<meta property="og:description" content="walidboulanouar/freefall 领跑(★47.8k) · 1 个新进榜">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mmlong818.github.io/ai-trending/report-2026-12-31.html">
+<meta property="og:site_name" content="AI 新项目崛起榜">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" type="application/rss+xml" title="AI 新项目崛起榜" href="rss.xml">
+<style>
+:root{--bg:#fbfaf7;--surface:#ffffff;--border:#e8e5de;--ink:#1b1a17;--ink-2:#5c5951;--ink-3:#8f8b80;--accent:#b8451f;--accent-soft:#faf1ee;--serif:Georgia,"Times New Roman",serif;--sans:-apple-system,"Segoe UI","Noto Sans SC",sans-serif;--green:#2d7a4f;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;}
+a{color:var(--accent);text-decoration:none;}
+a:hover{text-decoration:underline;}
+.muted{color:var(--ink-3);font-size:14px;}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px;}
+.masthead{border-bottom:3px double var(--border);padding:24px 0 16px;margin-bottom:8px;}
+.masthead-inner{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;}
+.logo{margin:0;font-family:var(--serif);font-size:26px;font-weight:normal;}
+.logo a{color:var(--ink);}
+.tagline{margin:4px 0 0;color:var(--ink-2);font-size:13px;}
+.nav{display:flex;gap:18px;font-size:14px;}
+.nav-item{color:var(--ink-2);}
+.nav-item.active{color:var(--accent);font-weight:600;}
+.foot{border-top:3px double var(--border);margin-top:48px;padding:20px 0;font-size:13px;color:var(--ink-3);text-align:center;}
+.foot a{color:var(--ink-2);}
+.pv-line{color:var(--ink-2);font-size:13px;font-variant-numeric:tabular-nums;}
+.pv-line span{color:var(--accent);font-weight:600;}
+main{padding:16px 0 32px;}
+.hero{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:28px 28px 24px;margin:8px 0 28px;}
+.hero-date{margin:0;color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums;}
+.hero-title{font-family:var(--serif);font-size:28px;font-weight:normal;margin:8px 0 6px;line-height:1.3;}
+.hero-title a{color:var(--ink);}
+.hero-sub{margin:0 0 14px;color:var(--ink-2);font-size:15px;}
+.hero-cta{display:inline-block;background:var(--accent);color:#fff;padding:8px 18px;border-radius:6px;font-size:14px;}
+.hero-cta:hover{background:#9c3a19;text-decoration:none;}
+.section-title{font-family:var(--serif);font-size:20px;font-weight:normal;border-bottom:1px solid var(--border);padding-bottom:8px;margin:32px 0 16px;}
+.section-title .count{color:var(--ink-3);font-size:14px;font-family:var(--sans);}
+.page-title{font-family:var(--serif);font-size:26px;font-weight:normal;margin:8px 0 20px;}
+.day-title{font-family:var(--serif);font-size:24px;font-weight:normal;margin:8px 0 16px;}
+.breadcrumbs{font-size:13px;color:var(--ink-3);margin:4px 0 8px;}
+.banner{background:var(--accent-soft);border:1px solid #e8c9c0;border-radius:8px;padding:12px 16px;margin:12px 0 20px;font-size:14px;}
+.feed{display:flex;flex-direction:column;gap:0;}
+.feed-card{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--border);}
+.feed-date{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums;min-width:90px;padding-top:2px;}
+.feed-title{color:var(--ink);font-weight:600;}
+.feed-title:hover{color:var(--accent);}
+.feed-sub{margin:2px 0 0;color:var(--ink-3);font-size:13px;}
+.archive-link{margin:28px 0;text-align:center;}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin-bottom:14px;}
+.card-changed{border-left:4px solid var(--accent);}
+.card-watched{border-left:4px solid #c9a227;}
+.card-error{border-left:4px solid #c0392b;}
+.card-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+.card-title{font-size:16px;font-weight:600;}
+.card-title a{color:var(--ink);}
+.card-title a:hover{color:var(--accent);}
+.card-title .rank{color:var(--ink-3);margin-right:6px;}
+.card-stats{display:flex;gap:14px;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.stat-delta{color:var(--green);font-weight:600;}
+.stat-stars{color:#c9a227;}
+.desc{color:var(--ink-2);margin:8px 0 0;font-size:14px;}
+.intro{margin:12px 0 8px;padding:12px 14px;background:var(--bg);border-radius:8px;font-size:14.5px;}
+.intro p{margin:0 0 8px;}
+.intro p:last-child{margin-bottom:0;}
+.intro strong{color:var(--accent);}
+.card-meta{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--ink-3);margin-top:10px;}
+.gh-link{margin-left:auto;color:var(--accent);}
+.topics{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;}
+.topic{font-size:11px;padding:2px 8px;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--ink-3);}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;background:var(--bg);border:1px solid var(--border);margin-left:6px;font-weight:normal;vertical-align:middle;}
+.badge-new{color:var(--accent);border-color:var(--accent);}
+.badge-base{color:var(--ink-3);border-color:var(--ink-3);}
+.badge-hot{color:#c0392b;border-color:#c0392b;}
+.badge-rank{color:var(--green);border-color:var(--green);}
+.badge-err{color:#c0392b;border-color:#c0392b;}
+.table-wrap{overflow-x:auto;}
+table{width:100%;border-collapse:collapse;font-size:14px;}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--border);}
+th{color:var(--ink-3);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px;white-space:nowrap;}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.col-rank{color:var(--ink-3);width:32px;}
+td a{color:var(--accent);}
+.brief{color:var(--ink-2);font-size:13px;line-height:1.5;min-width:230px;max-width:360px;}
+.meta-section ul{list-style:none;padding:0;font-size:14px;color:var(--ink-2);}
+.meta-section li{padding:4px 0;}
+.meta-section strong{color:var(--ink);}
+.search-box{margin:0 0 28px;}
+.search-box input{width:100%;padding:10px 14px;border:1px solid var(--border);border-radius:8px;font-size:15px;background:var(--surface);color:var(--ink);font-family:var(--sans);}
+.search-box input:focus{outline:none;border-color:var(--accent);}
+.search-results{margin-top:8px;}
+.search-hit{display:block;padding:8px 12px;border-bottom:1px solid var(--border);font-size:14px;}
+.search-hit:hover{background:var(--accent-soft);text-decoration:none;}
+.cal-month{margin-bottom:36px;}
+.cal-title{font-family:var(--serif);font-size:18px;font-weight:normal;margin:0 0 12px;}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;}
+.cal-dow{text-align:center;font-size:12px;color:var(--ink-3);padding:4px 0;font-weight:600;}
+.cal-cell{min-height:64px;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:6px;display:flex;flex-direction:column;justify-content:space-between;font-size:13px;}
+.cal-cell.empty{background:transparent;border:1px dashed var(--border);opacity:.4;}
+.cal-cell.has-report{color:var(--ink);}
+.cal-cell.has-report:hover{border-color:var(--accent);text-decoration:none;background:var(--accent-soft);}
+.cal-day{font-variant-numeric:tabular-nums;color:var(--ink-2);}
+.cal-count{font-size:11px;color:var(--accent);}
+.dual-section{display:flex;gap:28px;margin:8px 0 28px;}
+.dual-col{flex:1;min-width:0;}
+.dual-desc{color:var(--ink-3);font-size:13px;margin:0 0 12px;}
+.mini-list{display:flex;flex-direction:column;gap:0;}
+.mini-card{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--border);border-radius:8px;margin-bottom:6px;color:var(--ink);background:var(--surface);}
+.mini-card:hover{border-color:var(--accent);background:var(--accent-soft);text-decoration:none;}
+.mini-rank{color:var(--ink-3);font-size:15px;font-weight:600;min-width:18px;text-align:center;font-variant-numeric:tabular-nums;}
+.mini-name{flex:1;font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.mini-delta{color:var(--green);font-weight:600;font-size:14px;font-variant-numeric:tabular-nums;}
+.mini-stars{color:#c9a227;font-size:13px;font-variant-numeric:tabular-nums;}
+.mini-new{border-left:3px solid var(--accent);}
+.mini-brief{margin:-2px 0 8px 12px;color:var(--ink-3);font-size:12px;line-height:1.45;padding-left:28px;}
+.sig-cell{white-space:nowrap;}
+.sig{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;font-weight:600;white-space:nowrap;}
+.sig-hit{background:#fff7ed;color:#b8451f;border:1px solid #f0cdbb;}
+.sig-hn{background:#fff4e0;color:#c2601a;border:1px solid #f2d2a0;text-decoration:none;}
+a.sig-hn:hover{background:#ffe8c7;text-decoration:none;}
+.badge-sig{color:#b8451f;border-color:#f0cdbb;background:#fff7ed;}
+.badge-hn{color:#c2601a;border-color:#f2d2a0;background:#fff4e0;}
+.src-link{font-weight:600;}
+.tiny{color:var(--ink);font-size:13px;width:190px;min-width:160px;max-width:200px;}
+.sig-meta:empty{display:none;}
+.wk-gap{font-size:11px;color:var(--accent);border:1px solid #e8c9c0;border-radius:8px;padding:0 6px;margin-left:8px;font-family:var(--sans);}
+/* 双榜表格 9 列,720px 正文栏放不下:窄屏靠横向滚动,641px 以上让表格突破栏宽(两侧各留 20px,最宽 1200px 居中) */
+@media(min-width:641px){.table-wrap{width:min(1200px,100vw - 40px);margin-left:calc((100% - min(1200px,100vw - 40px))/2);}}
+.wk-day{margin-bottom:24px;}
+.wk-date{font-family:var(--serif);font-size:17px;margin:0 0 8px;}
+.wk-date a{color:var(--ink);}
+.wk-cols{display:flex;gap:20px;flex-wrap:wrap;}
+.wk-col{flex:1;min-width:260px;}
+.wk-col h4{margin:0 0 8px;font-size:14px;color:var(--ink-2);}
+.wk-list{list-style:none;margin:0;padding:0;}
+.wk-list li{display:flex;align-items:center;gap:10px;padding:7px 10px;border-bottom:1px solid var(--border);font-size:14px;}
+.wk-rank{color:var(--ink-3);min-width:16px;text-align:center;font-variant-numeric:tabular-nums;}
+.wk-list a{color:var(--ink);flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.wk-list a:hover{color:var(--accent);}
+.wk-delta{color:var(--green);font-weight:600;font-variant-numeric:tabular-nums;}
+.wk-stars{color:#c9a227;font-variant-numeric:tabular-nums;}
+.wk-new{list-style:none;padding:0;}
+.wk-new li{display:flex;align-items:center;gap:14px;padding:8px 0;border-bottom:1px solid var(--border);font-size:14px;}
+.wk-new a{color:var(--ink);font-weight:600;min-width:260px;}
+.wk-new a:hover{color:var(--accent);}
+.wk-meta{color:var(--ink-3);font-size:13px;}
+.wk-best{background:var(--accent-soft);border:1px solid #e8c9c0;border-radius:8px;padding:10px 14px;font-size:14px;}
+@media(max-width:640px){.masthead-inner{flex-direction:column;align-items:flex-start;}.logo{font-size:22px;}.hero-title{font-size:23px;}.nav{flex-wrap:wrap;gap:14px;}.feed-date{min-width:78px;}.cal-cell{min-height:52px;font-size:11px;}td .feed-sub{display:none;}.brief,.col-brief,.tiny,.col-tiny{display:none;}th.col-brief,th.col-tiny{display:none;}.sig-cell{white-space:normal;}.wk-cols{flex-direction:column;}}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <div class="brand">
+      <h1 class="logo">🔥 <a href="index.html">AI 新项目崛起榜</a></h1>
+      <p class="tagline">每天发现近 60 天新建、星数最高的 AI 项目</p>
+    </div>
+    <nav class="nav"><a class="nav-item " href="index.html">首页</a><a class="nav-item " href="weekly.html">周报</a><a class="nav-item " href="companies.html">组织</a><a class="nav-item " href="archive.html">存档</a><a class="nav-item " href="https://github.com/mmlong818/ai-trending">源码</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="breadcrumbs"><a href="index.html">首页</a> / <a href="archive.html">存档</a> / 2026-12-31</p>
+  <h2 class="day-title">2026-12-31 AI 趋势日报</h2>
+  <section><h2 class="section-title">🔥 今日涨星榜 <span class="count">GitHub Trending · 按今日新增星</span></h2>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>项目</th><th class="col-tiny">速览</th><th class="col-brief">简介</th><th>今日新增</th><th>总星数</th><th class="col-sig">信号</th><th>语言</th><th>状态</th></tr></thead>
+    <tbody><tr><td class="col-rank">1</td>
+      <td><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener">0x0funky/agent-sprite-forge</a></td>
+      <td class="tiny">把一句话需求变成 2D 游戏美术的智能体技能</td>
+      <td class="brief">Agent Sprite Forge 是把一句话需求变成 2D 游戏美术的智能体技能：角色、动作、地图，v1.0 起还能生成可在浏览器里直接玩的完整小游戏；支持 Claude Code、Codex、Grok 和 A…</td>
+      <td class="num">+2326</td>
+      <td class="num">★ 15k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">2</td>
+      <td><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener">BitterSecurity/Decepticon</a></td>
+      <td class="tiny">一个自主红队黑客智能体…</td>
+      <td class="brief">Decepticon 是一个自主红队黑客智能体(Autonomous Hacking Agent for Red Team):面向授权安全测试场景,让智能体自主规划并执行攻击链路,验证目标系统的真实防御水平。</td>
+      <td class="num">+2052</td>
+      <td class="num">★ 32.3k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">3</td>
+      <td><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">mattpocock/skills</a></td>
+      <td class="tiny">知名 TypeScript 教育者 Matt Pocock 开源的…</td>
+      <td class="brief">skills 是知名 TypeScript 教育者 Matt Pocock 开源的「真实工程」智能体技能集：他从自己 .agents 目录里拿出天天在用的技能，定位是写真应用而非 vibecoding。</td>
+      <td class="num">+1689</td>
+      <td class="num">★ 362.6k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>Shell</td><td></td></tr><tr><td class="col-rank">4</td>
+      <td><a href="https://github.com/pbakaus/impeccable" target="_blank" rel="noopener">pbakaus/impeccable</a></td>
+      <td class="tiny">给你的编程智能体准备的&quot;设计词汇表&quot;</td>
+      <td class="brief">impeccable 是给你的编程智能体准备的&quot;设计词汇表&quot;:一套让 AI 生成界面更精致的设计指令集——写代码时用 polish/bolder 引导风格,评审时用 critique/audit 挑毛病,在 AI…</td>
+      <td class="num">+1065</td>
+      <td class="num">★ 134.2k</td>
+      <td class="sig-cell"><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=46587284" target="_blank" rel="noopener" title="Impeccable Style">HN 103</a></td>
+      <td>Rust</td><td></td></tr><tr><td class="col-rank">5</td>
+      <td><a href="https://github.com/thisnick/agent-wechat" target="_blank" rel="noopener">thisnick/agent-wechat</a></td>
+      <td class="tiny">开源的第三方微信客户端（Rust 实现）</td>
+      <td class="brief">Agent WeChat 是开源的第三方微信客户端（Rust 实现）：提供桌面应用、wx 命令行、HTTP/WebSocket API 和 OpenClaw 智能体插件四种用法，无需运行官方微信客户端。</td>
+      <td class="num">+1024</td>
+      <td class="num">★ 5.8k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>HTML</td><td></td></tr><tr><td class="col-rank">6</td>
+      <td><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">NousResearch/hermes-agent</a></td>
+      <td class="tiny">NousResearch 推出的“会成长的 AI 代理”…</td>
+      <td class="brief">Hermes Agent 是 NousResearch 推出的“会成长的 AI 代理”(The agent that grows with you)——长期陪伴、持续学习用户习惯与偏好的通用 Agent,并提供桌面端。</td>
+      <td class="num">+776</td>
+      <td class="num">★ 278.3k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">7</td>
+      <td><a href="https://github.com/infiniflow/ragflow" target="_blank" rel="noopener">infiniflow/ragflow</a></td>
+      <td class="tiny">RAGFlow 起家于开源 RAG 引擎…</td>
+      <td class="brief">RAGFlow 起家于开源 RAG 引擎（以 OCR 和深度文档解析见长），如今已长成「智能体原生数据库」——一套面向智能体检索的上下文基础设施，9.6 万星的老牌项目。</td>
+      <td class="num">+635</td>
+      <td class="num">★ 97.3k</td>
+      <td class="sig-cell"><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=39896923" target="_blank" rel="noopener" title="RAGFlow is an open-source RAG engine based on OCR and document parsing">HN 230</a></td>
+      <td>Go</td><td></td></tr><tr><td class="col-rank">8</td>
+      <td><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">obra/superpowers</a></td>
+      <td class="tiny">一套面向编程智能体的完整软件开发方法论</td>
+      <td class="brief">Superpowers 是一套面向编程智能体的完整软件开发方法论：由可组合的技能加初始指令组成，让智能体「天生」按工程化流程干活，声称「真的能用」。</td>
+      <td class="num">+541</td>
+      <td class="num">★ 346.2k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>Shell</td><td>🆕</td></tr><tr><td class="col-rank">9</td>
+      <td><a href="https://github.com/yushui2022/Moltskin-Browser" target="_blank" rel="noopener">yushui2022/Moltskin-Browser</a></td>
+      <td class="tiny">基于改版 Chromium 159 的开源反检测指纹浏览器</td>
+      <td class="brief">Moltskin 是基于改版 Chromium 159 的开源反检测指纹浏览器：每个窗口运行在独立配置目录，拥有自成体系的硬件/系统指纹、Cookie 与代理，面向多账号运营与 AI 智能体的浏览器隔离。</td>
+      <td class="num">+520</td>
+      <td class="num">★ 2.9k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>Python</td><td>🆕</td></tr><tr><td class="col-rank">10</td>
+      <td><a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">firecrawl/firecrawl</a></td>
+      <td class="tiny">智能体时代的&quot;知识基础设施&quot;</td>
+      <td class="brief">Firecrawl 是智能体时代的&quot;知识基础设施&quot;:一个 API 统一完成网页搜索、抓取与结构化提取,还接通了 550 多家数据源,让 AI 智能体随时拿到干净可用的实时数据,20 万星明星项目。</td>
+      <td class="num">+515</td>
+      <td class="num">★ 226.6k</td>
+      <td class="sig-cell"><span class="muted">—</span></td>
+      <td>TypeScript</td><td>🆕</td></tr></tbody></table></div></section><section><h2 class="section-title">🆕 涨星榜新进榜详解</h2><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#8</span>
+      <a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">obra/superpowers</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+541</span><span class="stat-stars">★ 346.2k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:Superpowers 是一套面向编程智能体的完整软件开发方法论：由可组合的技能加初始指令组成，让智能体「天生」按工程化流程干活，声称「真的能用」。</p><p><strong>哪里好</strong>:流程完整——先从对话里逼出规格说明，分块给你确认设计，再生成连初级工程师都能照做的实施计划，然后进入「子智能体驱动开发」：多个智能体分工实现、互相检查，常能自主连续工作数小时不偏航；强调红绿 TDD、YAGNI、DRY；Claude Code、Codex、Cursor 等十几款智能体都能装。</p><p><strong>应用场景</strong>:给编程智能体装一套从需求到实现的完整工作流；团队标准化 AI 辅助开发；研究多智能体分工的工程实践。</p></div>
+  <div class="card-meta">
+    <span>Shell</span>
+    <span>MIT</span>
+    <span>建于 2025-10-09</span>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/obra/superpowers" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">ai</span><span class="topic">brainstorming</span><span class="topic">coding</span><span class="topic">obra</span><span class="topic">sdlc</span><span class="topic">skills</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#9</span>
+      <a href="https://github.com/yushui2022/Moltskin-Browser" target="_blank" rel="noopener">yushui2022/Moltskin-Browser</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+520</span><span class="stat-stars">★ 2.9k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:Moltskin 是基于改版 Chromium 159 的开源反检测指纹浏览器：每个窗口运行在独立配置目录，拥有自成体系的硬件/系统指纹、Cookie 与代理，面向多账号运营与 AI 智能体的浏览器隔离。</p><p><strong>哪里好</strong>:内核层 10 处补丁逐窗口隔离 OS/GPU/字体/Canvas 等指纹并防 WebRTC 泄露；代理池可直接粘贴 Clash/Mihomo 配置，自动做时区语言与出口 IP 对齐；本地优先、MIT 许可，可当作 Claude Code、Codex、Playwright 的隔离浏览器。</p><p><strong>应用场景</strong>:多账号的视觉化运营；给智能体分配互相隔离的浏览器环境；对环境一致性要求高的自动化测试。<em>⚠️ 请遵守目标平台服务条款，勿用于滥用场景。</em></p></div>
+  <div class="card-meta">
+    <span>Python</span>
+    <span>MIT</span>
+    <span>建于 2026-10-25</span>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/yushui2022/Moltskin-Browser" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">ai-agent</span><span class="topic">anti-detect-browser</span><span class="topic">browser-automation</span><span class="topic">claude-code</span><span class="topic">fingerprint-browser</span><span class="topic">mcp</span></div>
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#10</span>
+      <a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">firecrawl/firecrawl</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+515</span><span class="stat-stars">★ 226.6k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:Firecrawl 是智能体时代的"知识基础设施":一个 API 统一完成网页搜索、抓取与结构化提取,还接通了 550 多家数据源,让 AI 智能体随时拿到干净可用的实时数据,20 万星明星项目。</p><p><strong>哪里好</strong>:把"会爬网页"这件脏活累活标准化成一次调用;输出对 LLM 友好的结构化内容;550+ 数据连接器一站式接入;Claude 等主流智能体生态广泛集成。</p><p><strong>应用场景</strong>:给编程/研究智能体接实时网页知识;RAG 管线的网页数据采集;竞品监控与市场情报自动化。</p></div>
+  <div class="card-meta">
+    <span>TypeScript</span>
+    <span>AGPL-3.0</span>
+    <span>建于 2024-04-15</span>
+    <span class="sig-meta"></span>
+    <a class="gh-link src-link" href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">ai</span><span class="topic">ai-agents</span><span class="topic">ai-crawler</span><span class="topic">ai-scraping</span><span class="topic">ai-search</span><span class="topic">crawler</span></div>
+</article></section><section><h2 class="section-title">🚀 新项目崛起榜 <span class="count">近60天新建 · 按总星</span></h2>
+    <div class="table-wrap"><table><thead><tr><th>#</th><th>项目</th><th class="col-tiny">速览</th><th class="col-brief">简介</th><th>总星数</th><th>日涨星</th><th class="col-sig">信号</th><th>语言</th><th>状态</th></tr></thead>
+    <tbody><tr><td class="col-rank">1</td>
+      <td><a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">walidboulanouar/freefall</a></td>
+      <td class="tiny">开源的「语音 + 屏幕」桌面智能体</td>
+      <td class="brief">freefall 是开源的「语音 + 屏幕」桌面智能体：自称 OpenAI Skydive 的头号开源替代，口号是「你说，它来点」——边听你说话边把屏幕画面和语音流式送给模型，话没说完就已开始动手。</td>
+      <td class="num">★ 47.8k</td>
+      <td class="num">+685</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 5 组关键词同时命中">🎯 5 组</span></td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">2</td>
+      <td><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a></td>
+      <td class="tiny">一个约 1.7MB 的纯 Rust 无头 3D 多面体建模引擎</td>
+      <td class="brief">Sculta 是一个约 1.7MB 的纯 Rust 无头 3D 多面体建模引擎,专为 AI 智能体打造,定位是&quot;无头 Blender 的独立替代品&quot;:提供 B-rep 建模、CLI、WASM 与 MCP 服务器。</td>
+      <td class="num">★ 42.6k</td>
+      <td class="num">+651</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 2 组关键词同时命中">🎯 2 组</span></td>
+      <td>Rust</td><td></td></tr><tr><td class="col-rank">3</td>
+      <td><a href="https://github.com/janestreet/agent_skills" target="_blank" rel="noopener">janestreet/agent_skills</a></td>
+      <td class="tiny">传奇量化巨头 Jane Street 开源的智能体技能合集</td>
+      <td class="brief">agent_skills 是传奇量化巨头 Jane Street 开源的智能体技能合集:每个技能一个 SKILL.md 目录,首发 socratic-tutor——把任意 LLM 变成严格的苏格拉底式私人导师。</td>
+      <td class="num">★ 22.5k</td>
+      <td class="num">+311</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 1 组关键词同时命中">🎯 1 组</span></td>
+      <td></td><td>🔥</td></tr><tr><td class="col-rank">4</td>
+      <td><a href="https://github.com/ersinkoc/phonebox" target="_blank" rel="noopener">ersinkoc/phonebox</a></td>
+      <td class="tiny">把闲置安卓手机变成电脑桌面小屏的工具</td>
+      <td class="brief">PhoneBox 是把闲置安卓手机变成电脑桌面小屏的工具：手机端是全屏 Android 应用，电脑端是一个小型代理程序，用来显示电脑状态、AI 编程额度与会话、音乐和触控按钮，支持 Windows、Linux 和…</td>
+      <td class="num">★ 21.3k</td>
+      <td class="num">+311</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 2 组关键词同时命中">🎯 2 组</span></td>
+      <td>JavaScript</td><td></td></tr><tr><td class="col-rank">5</td>
+      <td><a href="https://github.com/erkamyaman/rust-anything" target="_blank" rel="noopener">erkamyaman/rust-anything</a></td>
+      <td class="tiny">一套「把现有应用逐块重写成 Rust」的工具</td>
+      <td class="brief">Rust Anything 是一套「把现有应用逐块重写成 Rust」的工具：先记录原程序的行为，再用同样的输入回放给 Rust 版本，一步步对照两者差异，保证移植不跑偏；以 Claude Code 插件和技能形式提…</td>
+      <td class="num">★ 18.9k</td>
+      <td class="num">+18912</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 1 组关键词同时命中">🎯 1 组</span><br><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=50767806" target="_blank" rel="noopener" title="Port your codebase to Rust with AI coding agents">HN 13</a></td>
+      <td>Rust</td><td>🆕</td></tr><tr><td class="col-rank">6</td>
+      <td><a href="https://github.com/microsoft/FreeHand" target="_blank" rel="noopener">microsoft/FreeHand</a></td>
+      <td class="tiny">微软开源的极简智能体框架（harness）</td>
+      <td class="brief">FreeHand 是微软开源的极简智能体框架（harness）：把「苦涩的教训」用到框架上——只给模型约 200 词的运行时说明、一个 bash 工具和对自身上下文的管理权，其余决策全部交给模型。</td>
+      <td class="num">★ 15.4k</td>
+      <td class="num">+218</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 1 组关键词同时命中">🎯 1 组</span><br><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=50770612" target="_blank" rel="noopener" title="FreeHand">HN 449</a></td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">7</td>
+      <td><a href="https://github.com/gary23w/f-ck_data_brokers" target="_blank" rel="noopener">gary23w/f-ck_data_brokers</a></td>
+      <td class="tiny">一个免费开源的 Python 脚本</td>
+      <td class="brief">f*ck_data_brokers.py 是一个免费开源的 Python 脚本：单个文件、零依赖，替你向数据经纪商批量发送「退出（opt-out）与删除」请求，把你的个人信息从各类「人物搜索」网站上移除。</td>
+      <td class="num">★ 14.7k</td>
+      <td class="num">+247</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 1 组关键词同时命中">🎯 1 组</span><br><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=50658191" target="_blank" rel="noopener" title="Show HN: Fuck_data_brokers.py">HN 262</a></td>
+      <td>Python</td><td></td></tr><tr><td class="col-rank">8</td>
+      <td><a href="https://github.com/PopostAI/popost" target="_blank" rel="noopener">PopostAI/popost</a></td>
+      <td class="tiny">一个本地运行的 AI 二创工作台</td>
+      <td class="brief">Popost 是一个本地运行的 AI 二创工作台：把 TikTok、Instagram、YouTube、小红书等 10 多个平台的爆款视频或图文链接，变成可编辑的工程项目，再用智能体改写成你自己的版本。</td>
+      <td class="num">★ 13.7k</td>
+      <td class="num">+403</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 7 组关键词同时命中">🎯 7 组</span></td>
+      <td>TypeScript</td><td></td></tr><tr><td class="col-rank">9</td>
+      <td><a href="https://github.com/saadkamal/opensky" target="_blank" rel="noopener">saadkamal/opensky</a></td>
+      <td class="tiny">开源的 OpenAI Skydive 替代品</td>
+      <td class="brief">Opensky 是开源的 OpenAI Skydive 替代品：免费的 AI 桌面智能体，覆盖 macOS、Windows、Linux，用语音或文字指挥它操作电脑——开应用、指按钮、点击、滚动、跨窗口输入。</td>
+      <td class="num">★ 10k</td>
+      <td class="num">+234</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 6 组关键词同时命中">🎯 6 组</span><br><a class="sig sig-hn" href="https://news.ycombinator.com/item?id=50920909" target="_blank" rel="noopener" title="Opensky – Open-source alternative to OpenAI Skydive">HN 615</a></td>
+      <td>JavaScript</td><td></td></tr><tr><td class="col-rank">10</td>
+      <td><a href="https://github.com/alesha-pro/llm.asm" target="_blank" rel="noopener">alesha-pro/llm.asm</a></td>
+      <td class="tiny">一个用纯 x86-64 汇编（NASM）和手写 Ampere…</td>
+      <td class="brief">llm.asm 是一个用纯 x86-64 汇编（NASM）和手写 Ampere SASS 写的「Ring-0 AI 操作系统」：从 UEFI 直接引导，不依赖 Linux、CUDA、NVIDIA 驱动甚至 libc…</td>
+      <td class="num">★ 10k</td>
+      <td class="num">+79</td>
+      <td class="sig-cell"><span class="sig sig-hit" title="被 1 组关键词同时命中">🎯 1 组</span></td>
+      <td>Assembly</td><td></td></tr></tbody></table></div></section><section><h2 class="section-title">🆕 崛起榜新进榜 / 重大变化</h2><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#3</span>
+      <a href="https://github.com/janestreet/agent_skills" target="_blank" rel="noopener">janestreet/agent_skills</a>
+      <span class="badge badge-hot">🔥 涨星加速 112→311</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+311</span><span class="stat-stars">★ 22.5k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:agent_skills 是传奇量化巨头 Jane Street 开源的智能体技能合集:每个技能一个 SKILL.md 目录,首发 socratic-tutor——把任意 LLM 变成严格的苏格拉底式私人导师。</p><p><strong>哪里好</strong>:顶级量化机构出品,教学设计极其讲究:诊断测试→0-5 级技能图谱→单题提问→间隔复习→结业测评完整闭环;标准 SKILL.md 格式,主流智能体与聊天机器人通用。</p><p><strong>应用场景</strong>:用 Claude Code 等智能体系统地学习任意主题;团队培训与个人自学;SKILL.md 技能开发的权威范例。</p></div>
+  <div class="card-meta">
+    
+    <span>MIT</span>
+    <span>建于 2026-11-03</span>
+    <span class="sig-meta"><span class="badge badge-sig">🎯 命中 1 组</span></span>
+    <a class="gh-link src-link" href="https://github.com/janestreet/agent_skills" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  
+</article><article class="card card-changed">
+  <div class="card-head">
+    <div class="card-title">
+      <span class="rank">#5</span>
+      <a href="https://github.com/erkamyaman/rust-anything" target="_blank" rel="noopener">erkamyaman/rust-anything</a>
+      <span class="badge badge-new">🆕 新进榜</span>
+    </div>
+    <div class="card-stats"><span class="stat-delta">+18912</span><span class="stat-stars">★ 18.9k</span></div>
+  </div>
+  
+  <div class="intro"><p><strong>是什么</strong>:Rust Anything 是一套「把现有应用逐块重写成 Rust」的工具：先记录原程序的行为，再用同样的输入回放给 Rust 版本，一步步对照两者差异，保证移植不跑偏；以 Claude Code 插件和技能形式提供，也支持 Codex、Cursor。</p><p><strong>哪里好</strong>:不是让 AI 一把梭重写，而是「记录→回放→卡关」的可验证流程，每次对照原始行为；覆盖 TypeScript、Python、Go、Java、C#、Swift 等 12 种语言的移植；免费 CLI 本地运行、无账号无遥测，另有付费版提供提速预估和 52 个迁移技能。</p><p><strong>应用场景</strong>:把性能敏感的模块从脚本语言迁到 Rust；让编程智能体做可验证的渐进式重写；先评估提速空间再决定要不要移植。</p></div>
+  <div class="card-meta">
+    <span>Rust</span>
+    <span>MIT</span>
+    <span>建于 2026-11-16</span>
+    <span class="sig-meta"><span class="badge badge-sig">🎯 命中 1 组</span><a class="badge badge-hn" href="https://news.ycombinator.com/item?id=50767806" target="_blank" rel="noopener" title="Port your codebase to Rust with AI coding agents">HN 13↑ · 2评</a></span>
+    <a class="gh-link src-link" href="https://github.com/erkamyaman/rust-anything" target="_blank" rel="noopener">来源:GitHub ↗</a>
+  </div>
+  <div class="topics"><span class="topic">agent-skills</span><span class="topic">claude-code</span><span class="topic">cli</span><span class="topic">code-migration</span><span class="topic">codex</span><span class="topic">ffi</span></div>
+</article></section><section class="meta-section"><h2 class="section-title">📈 追踪元数据</h2><ul>
+    <li>涨星榜:<strong>10</strong> 个 AI 项目(来自 GitHub Trending 今日榜)</li>
+    <li>崛起榜候选池:<strong>1664</strong> 个近60天新建 AI 项目(原始 3249)</li>
+    <li>关键词:<strong>62</strong> 组 · 失败 0 组</li>
+    <li>数据源:github-api(anonymous) · 生成于 2026-12-31 04:19</li>
+  </ul></section>
+  <p class="archive-link"><a href="archive.html">← 返回存档</a></p>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>每天 12:00 自动更新 · 数据源 GitHub Search API / GitHub Trending / Hacker News · <a href="https://github.com/mmlong818/ai-trending">源代码</a></p>
+    <p class="pv-line">📖 全站累计阅读 <span id="site-pv-display">12,000</span> 次</p>
+    <p class="muted">候选池:近 60 天新建的 AI 项目 · 按总星排序 = 崛起热度</p>
+  </div>
+  <span id="busuanzi_value_site_pv" style="display:none"></span>
+  <script>
+  (function(){
+    var BASE = 12000; // 阅读量基数:显示值 = 基数 + 真实计数
+    function fmt(n){ return Number(n).toLocaleString('zh-CN'); }
+    function upd(){
+      var pv = document.getElementById('busuanzi_value_site_pv');
+      var d1 = document.getElementById('site-pv-display');
+      var pvNum = parseInt(pv && pv.textContent, 10);
+      if (d1 && !isNaN(pvNum)) d1.textContent = fmt(BASE + pvNum);
+    }
+    var el = document.getElementById('busuanzi_value_site_pv');
+    if (el) new MutationObserver(upd).observe(el, {childList:true, characterData:true, subtree:true});
+    upd();
+  })();
+  </script>
+</footer>
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>
